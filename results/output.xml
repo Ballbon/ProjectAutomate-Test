@@ -1,0 +1,3778 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.1 on win32)" generated="2026-03-16T14:29:39.007943" rpa="false" schemaversion="5">
+<suite id="s1" name="ProjectAutomate Test" source="C:\ProjectAutomate Test">
+<suite id="s1-s1" name="Testcase" source="C:\ProjectAutomate Test\Testcase">
+<suite id="s1-s1-s1" name="LoginTestcase" source="C:\ProjectAutomate Test\Testcase\LoginTestcase.robot">
+<kw name="Run Keywords" owner="BuiltIn" type="SETUP">
+<kw name="Open Website" owner="LoginKeyword">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-03-16T14:29:39.629870" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 300.0, "timeout": 30000.0, "tracesDir": "C:\\ProjectAutomate Test\\results\\browser\\traces\\temp\\cf1512bd-430e-4d82-84da-21233e38acf8"}</msg>
+<msg time="2026-03-16T14:29:39.707148" level="INFO">Starting Browser process C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:9352</msg>
+<msg time="2026-03-16T14:29:41.060045" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":300,"timeout":30000,"tracesDir":"C:\\ProjectAutomate Test\\results\\browser\\traces\\temp\\cf1512bd-430e-4d82-84da-21233e38acf8"}</msg>
+<arg>${BROWSER}</arg>
+<arg>headless=False</arg>
+<arg>slowMo=0.3</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-03-16T14:29:39.628868" elapsed="1.432178"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-03-16T14:29:41.064059" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-03-16T14:29:41.086875" level="INFO">Successfully created context. </msg>
+<msg time="2026-03-16T14:29:41.087882" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<arg>viewport={'width':1280,'height':720}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-03-16T14:29:41.061046" elapsed="0.026836"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-16T14:29:41.822008" level="INFO">Successfully initialized new page object and opened url: http://localhost:8081/shabu/</msg>
+<arg>${URL}</arg>
+<arg>wait_until=domcontentloaded</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-03-16T14:29:41.087882" elapsed="0.735641"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:39.627860" elapsed="2.195663"/>
+</kw>
+<kw name="Exel open" owner="LoginKeyword">
+<kw name="Open Excel Document" owner="ExcelLibrary">
+<arg>${TABLE}</arg>
+<arg>${SHEET}</arg>
+<doc>Opens xlsx document file.</doc>
+<status status="PASS" start="2026-03-16T14:29:41.826637" elapsed="0.012334"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:41.824548" elapsed="0.015438"/>
+</kw>
+<arg>Open Website</arg>
+<arg>AND</arg>
+<arg>Exel open</arg>
+<doc>Executes all the given keywords in a sequence.</doc>
+<status status="PASS" start="2026-03-16T14:29:39.626176" elapsed="2.213810"/>
+</kw>
+<test id="s1-s1-s1-t1" name="Login Test Page" line="9">
+<kw name="Go to Customer Home Page" owner="LoginKeyword">
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:29:41.872001" level="INFO">Clicks the element '//i[@class='fas fa-user']'.</msg>
+<arg>${customerBTU}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:41.870462" elapsed="0.417554"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:41.869659" elapsed="0.419370"/>
+</kw>
+<kw name="Go to login page" owner="LoginKeyword">
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:29:42.292038" level="INFO">Clicks the element '//a[@class='logout-btn']'.</msg>
+<arg>${gotoLogin}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:42.291026" elapsed="0.401327"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:42.290053" elapsed="0.402300"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Read Row Excel" owner="LoginKeyword">
+<kw name="Read Excel Row" owner="ExcelLibrary">
+<msg time="2026-03-16T14:29:42.696405" level="INFO">${data} = ['TC1', 'Ballzaza1', 'Ballzaza1', 'ยินดีต้อนรับสู่ ShaBu By กำนันไข่', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<doc>Returns content of a row from the current sheet of the document.</doc>
+<status status="PASS" start="2026-03-16T14:29:42.695407" elapsed="0.001501"/>
+</kw>
+<return>
+<value>${data}</value>
+<status status="PASS" start="2026-03-16T14:29:42.696908" elapsed="0.001007"/>
+</return>
+<msg time="2026-03-16T14:29:42.697915" level="INFO">${data} = ['TC1', 'Ballzaza1', 'Ballzaza1', 'ยินดีต้อนรับสู่ ShaBu By กำนันไข่', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<status status="PASS" start="2026-03-16T14:29:42.694399" elapsed="0.004027"/>
+</kw>
+<kw name="Input Login Data" owner="LoginKeyword">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:29:42.700464" level="INFO">Fills the text 'Ballzaza1' in the given field.</msg>
+<arg>${usernameLogin}</arg>
+<arg>${data[1]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:42.698426" elapsed="0.336691"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:29:43.039747" level="INFO">Fills the text 'Ballzaza1' in the given field.</msg>
+<arg>${passwordLogin}</arg>
+<arg>${data[2]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:43.036124" elapsed="0.344172"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:29:43.382876" level="INFO">Clicks the element '//button[@id='loginBtn']'.</msg>
+<arg>${submitLogin}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:43.381292" elapsed="0.410871"/>
+</kw>
+<arg>${data}</arg>
+<status status="PASS" start="2026-03-16T14:29:42.698426" elapsed="1.094848"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:29:43.795311" level="INFO">${expected_result} = ยินดีต้อนรับสู่ ShaBu By กำนันไข่</msg>
+<var>${expected_result}</var>
+<arg>${data[3]}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:29:43.793274" elapsed="0.002037"/>
+</kw>
+<kw name="Get Login Message" owner="LoginKeyword">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:29:43.799121" level="INFO">${actual} = </msg>
+<var>${actual}</var>
+<arg>${EMPTY}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:29:43.797028" elapsed="0.002093"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:44.258029" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-1.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-1.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:44.258945" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:44.260022" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</msg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:43.801073" elapsed="0.474307">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:29:44.276389" level="INFO">${username_error} = False</msg>
+<var>${username_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:43.800072" elapsed="0.476317"/>
+</kw>
+<if>
+<branch type="IF" condition="${username_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='usernameError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:44.279220" elapsed="0.000000"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:44.279826" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:44.276389" elapsed="0.003437"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:44.276389" elapsed="0.003437"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:44.717985" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-2.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-2.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:44.719513" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:44.719513" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</msg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:44.282397" elapsed="0.446271">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:29:44.728668" level="INFO">${password_error} = False</msg>
+<var>${password_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:44.280881" elapsed="0.448788"/>
+</kw>
+<if>
+<branch type="IF" condition="${password_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='passwordError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:44.730700" elapsed="0.000000"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:44.730700" elapsed="0.001537"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:44.729669" elapsed="0.002568"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:44.729669" elapsed="0.002568"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:44.744950" level="INFO">Waited for Element with selector //div[@id='errorAlert'] at state visible</msg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:44.733275" elapsed="0.013190"/>
+</kw>
+<msg time="2026-03-16T14:29:44.746465" level="INFO">${err_wrong} = True</msg>
+<var>${err_wrong}</var>
+<arg>Wait For Elements State</arg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:44.732237" elapsed="0.014775"/>
+</kw>
+<if>
+<branch type="IF" condition="${err_wrong}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:29:44.814325" level="INFO">Text: 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง'</msg>
+<msg time="2026-03-16T14:29:44.815331" level="INFO">${text} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${text}</var>
+<arg>${errorLoginmiss}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:44.748548" elapsed="0.066783"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:29:44.817912" level="INFO">${actual} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:29:44.816324" elapsed="0.001588"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:44.747012" elapsed="0.070900"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:44.747012" elapsed="0.071918"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:45.540516" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-3.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-3.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:45.542024" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:45.543037" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</msg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:44.820449" elapsed="0.728675">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:29:45.549124" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:44.818930" elapsed="0.730194"/>
+</kw>
+<if>
+<branch type="IF" condition="${login_success}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//h1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:45.550231" elapsed="0.000895"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:45.551126" elapsed="0.001000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:45.550231" elapsed="0.001895"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:45.550231" elapsed="0.001895"/>
+</if>
+<return>
+<value>${actual}</value>
+<status status="PASS" start="2026-03-16T14:29:45.552126" elapsed="0.000000"/>
+</return>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${actual}' == ''</arg>
+<arg>Set Variable</arg>
+<arg>${actual}</arg>
+<arg>No message found</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:45.552126" elapsed="0.001011"/>
+</kw>
+<msg time="2026-03-16T14:29:45.553137" level="INFO">${actual_result} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual_result}</var>
+<status status="PASS" start="2026-03-16T14:29:43.796403" elapsed="1.756734"/>
+</kw>
+<kw name="Verify And Save Result" owner="LoginKeyword">
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>5</arg>
+<arg>${actual}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:29:45.554136" elapsed="0.001002"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<msg time="2026-03-16T14:29:45.556136" level="FAIL">ยินดีต้อนรับสู่ ShaBu By กำนันไข่ != ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="FAIL" start="2026-03-16T14:29:45.555138" elapsed="0.004572">ยินดีต้อนรับสู่ ShaBu By กำนันไข่ != ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</status>
+</kw>
+<msg time="2026-03-16T14:29:45.559710" level="INFO">${status} = False</msg>
+<var>${status}</var>
+<arg>Should Be Equal As Strings</arg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:45.555138" elapsed="0.004572"/>
+</kw>
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-03-16T14:29:45.561198" level="INFO">${result_text} = Fail</msg>
+<var>${result_text}</var>
+<arg>${status}</arg>
+<arg>Pass</arg>
+<arg>Fail</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-03-16T14:29:45.561198" elapsed="0.001009"/>
+</kw>
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>6</arg>
+<arg>${result_text}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:29:45.562207" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Row ${row}: ${result_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:29:45.563207" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>-----------------------------------</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:29:45.564207" elapsed="0.000000"/>
+</kw>
+<arg>${row}</arg>
+<arg>${expected_result}</arg>
+<arg>${actual_result}</arg>
+<status status="PASS" start="2026-03-16T14:29:45.554136" elapsed="0.011073"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:46.680482" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-4.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-4.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:46.680482" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:46.682409" level="FAIL">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</msg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:45.565209" elapsed="1.125976">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:29:46.691185" level="INFO">${is_success} = False</msg>
+<var>${is_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:45.565209" elapsed="1.126998"/>
+</kw>
+<if>
+<branch type="IF" condition="${is_success}">
+<kw name="Click Logout" owner="LoginKeyword">
+<status status="NOT RUN" start="2026-03-16T14:29:46.693197" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${is_success}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:46.694196" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:46.692207" elapsed="0.001989"/>
+</branch>
+<branch type="ELSE">
+<kw name="Reload" owner="Browser">
+<msg time="2026-03-16T14:29:47.056533" level="INFO">Reloaded page with options: {"waitUntil": "load"}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Reloads current active page.</doc>
+<status status="PASS" start="2026-03-16T14:29:46.695184" elapsed="0.361349"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:47.086533" level="INFO">Waited for Element with selector //input[@id='usernameInput'] at state visible</msg>
+<arg>${usernameLogin}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:47.057547" elapsed="0.028986"/>
+</kw>
+<kw name="Continue For Loop" owner="BuiltIn">
+<msg time="2026-03-16T14:29:47.088197" level="INFO">Continuing for loop from the next iteration.</msg>
+<doc>Skips the current FOR loop iteration and continues from the next.</doc>
+<status status="PASS" start="2026-03-16T14:29:47.086533" elapsed="0.001664"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:46.694196" elapsed="0.394001"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:46.692207" elapsed="0.395990"/>
+</if>
+<var name="${row}">2</var>
+<status status="PASS" start="2026-03-16T14:29:42.693876" elapsed="4.394321"/>
+</iter>
+<iter>
+<kw name="Read Row Excel" owner="LoginKeyword">
+<kw name="Read Excel Row" owner="ExcelLibrary">
+<msg time="2026-03-16T14:29:47.093582" level="INFO">${data} = ['TC2', 'Ball', 'Ballza01', 'ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษรชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<doc>Returns content of a row from the current sheet of the document.</doc>
+<status status="PASS" start="2026-03-16T14:29:47.092472" elapsed="0.001110"/>
+</kw>
+<return>
+<value>${data}</value>
+<status status="PASS" start="2026-03-16T14:29:47.094485" elapsed="0.001097"/>
+</return>
+<msg time="2026-03-16T14:29:47.095582" level="INFO">${data} = ['TC2', 'Ball', 'Ballza01', 'ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษรชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<status status="PASS" start="2026-03-16T14:29:47.090850" elapsed="0.005734"/>
+</kw>
+<kw name="Input Login Data" owner="LoginKeyword">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:29:47.102230" level="INFO">Fills the text 'Ball' in the given field.</msg>
+<arg>${usernameLogin}</arg>
+<arg>${data[1]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:47.097921" elapsed="0.332697"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:29:47.434166" level="INFO">Fills the text 'Ballza01' in the given field.</msg>
+<arg>${passwordLogin}</arg>
+<arg>${data[2]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:47.430618" elapsed="0.325650"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:29:47.758811" level="INFO">Clicks the element '//button[@id='loginBtn']'.</msg>
+<arg>${submitLogin}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:47.757786" elapsed="0.353541"/>
+</kw>
+<arg>${data}</arg>
+<status status="PASS" start="2026-03-16T14:29:47.096584" elapsed="1.015331"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:29:48.114109" level="INFO">${expected_result} = ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษรชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${expected_result}</var>
+<arg>${data[3]}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.112451" elapsed="0.002279"/>
+</kw>
+<kw name="Get Login Message" owner="LoginKeyword">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:29:48.116985" level="INFO">${actual} = </msg>
+<var>${actual}</var>
+<arg>${EMPTY}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.116372" elapsed="0.001472"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:48.127960" level="INFO">Waited for Element with selector //div[@id='usernameError'] at state visible</msg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.119532" elapsed="0.008428"/>
+</kw>
+<msg time="2026-03-16T14:29:48.128975" level="INFO">${username_error} = True</msg>
+<var>${username_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.118436" elapsed="0.010539"/>
+</kw>
+<if>
+<branch type="IF" condition="${username_error}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:29:48.166523" level="INFO">Text: 'ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร'</msg>
+<msg time="2026-03-16T14:29:48.168156" level="INFO">${text} = ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร</msg>
+<var>${text}</var>
+<arg>//div[@id='usernameError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.129974" elapsed="0.039201"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:29:48.170173" level="INFO">${actual} = ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.169175" elapsed="0.002000"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:48.128975" elapsed="0.042597"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:48.128975" elapsed="0.042597"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:48.632269" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-5.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-5.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:48.632269" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:48.632269" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</msg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:48.172086" elapsed="0.472282">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:29:48.645385" level="INFO">${password_error} = False</msg>
+<var>${password_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.171572" elapsed="0.474808"/>
+</kw>
+<if>
+<branch type="IF" condition="${password_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='passwordError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:48.647924" elapsed="0.000000"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:48.648953" elapsed="0.001002"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:48.646914" elapsed="0.003041"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:48.646914" elapsed="0.003041"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:48.664869" level="INFO">Waited for Element with selector //div[@id='errorAlert'] at state visible</msg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.652335" elapsed="0.012534"/>
+</kw>
+<msg time="2026-03-16T14:29:48.664869" level="INFO">${err_wrong} = True</msg>
+<var>${err_wrong}</var>
+<arg>Wait For Elements State</arg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.649955" elapsed="0.016437"/>
+</kw>
+<if>
+<branch type="IF" condition="${err_wrong}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:29:48.693251" level="INFO">Text: 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง'</msg>
+<msg time="2026-03-16T14:29:48.694236" level="INFO">${text} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${text}</var>
+<arg>${errorLoginmiss}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.668059" elapsed="0.027183"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:29:48.696582" level="INFO">${actual} = ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษรชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.695242" elapsed="0.002357"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:48.666392" elapsed="0.031207"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:48.666392" elapsed="0.031207"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:49.146876" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-6.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-6.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:49.147888" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:49.147888" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</msg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:48.698638" elapsed="0.459345">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:29:49.157983" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:48.697599" elapsed="0.461934"/>
+</kw>
+<if>
+<branch type="IF" condition="${login_success}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//h1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:49.160563" elapsed="0.001508"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:49.162071" elapsed="0.001025"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:49.159533" elapsed="0.003563"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:49.159533" elapsed="0.003563"/>
+</if>
+<return>
+<value>${actual}</value>
+<status status="PASS" start="2026-03-16T14:29:49.163096" elapsed="0.000995"/>
+</return>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${actual}' == ''</arg>
+<arg>Set Variable</arg>
+<arg>${actual}</arg>
+<arg>No message found</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:49.164091" elapsed="0.000000"/>
+</kw>
+<msg time="2026-03-16T14:29:49.165076" level="INFO">${actual_result} = ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษรชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual_result}</var>
+<status status="PASS" start="2026-03-16T14:29:48.114730" elapsed="1.050346"/>
+</kw>
+<kw name="Verify And Save Result" owner="LoginKeyword">
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>5</arg>
+<arg>${actual}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:29:49.166597" elapsed="0.001019"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-03-16T14:29:49.168148" elapsed="0.000000"/>
+</kw>
+<msg time="2026-03-16T14:29:49.169156" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Should Be Equal As Strings</arg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:49.167616" elapsed="0.002167"/>
+</kw>
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-03-16T14:29:49.170503" level="INFO">${result_text} = Pass</msg>
+<var>${result_text}</var>
+<arg>${status}</arg>
+<arg>Pass</arg>
+<arg>Fail</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-03-16T14:29:49.170503" elapsed="0.001523"/>
+</kw>
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>6</arg>
+<arg>${result_text}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:29:49.172026" elapsed="0.002028"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Row ${row}: ${result_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:29:49.174054" elapsed="0.000994"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>-----------------------------------</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:29:49.175048" elapsed="0.001522"/>
+</kw>
+<arg>${row}</arg>
+<arg>${expected_result}</arg>
+<arg>${actual_result}</arg>
+<status status="PASS" start="2026-03-16T14:29:49.165076" elapsed="0.011494"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:50.290063" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-7.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-7.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:50.291060" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:50.292068" level="FAIL">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</msg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:49.178255" elapsed="1.122516">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:29:50.300771" level="INFO">${is_success} = False</msg>
+<var>${is_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:49.176570" elapsed="1.125715"/>
+</kw>
+<if>
+<branch type="IF" condition="${is_success}">
+<kw name="Click Logout" owner="LoginKeyword">
+<status status="NOT RUN" start="2026-03-16T14:29:50.303536" elapsed="0.001021"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${is_success}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:50.304557" elapsed="0.000998"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:50.303021" elapsed="0.003047"/>
+</branch>
+<branch type="ELSE">
+<kw name="Reload" owner="Browser">
+<msg time="2026-03-16T14:29:50.662371" level="INFO">Reloaded page with options: {"waitUntil": "load"}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Reloads current active page.</doc>
+<status status="PASS" start="2026-03-16T14:29:50.306580" elapsed="0.357258"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:50.688490" level="INFO">Waited for Element with selector //input[@id='usernameInput'] at state visible</msg>
+<arg>${usernameLogin}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:50.664346" elapsed="0.025214"/>
+</kw>
+<kw name="Continue For Loop" owner="BuiltIn">
+<msg time="2026-03-16T14:29:50.690506" level="INFO">Continuing for loop from the next iteration.</msg>
+<doc>Skips the current FOR loop iteration and continues from the next.</doc>
+<status status="PASS" start="2026-03-16T14:29:50.689560" elapsed="0.003186"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:50.306068" elapsed="0.386678"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:50.303021" elapsed="0.389725"/>
+</if>
+<var name="${row}">3</var>
+<status status="PASS" start="2026-03-16T14:29:47.088197" elapsed="3.604549"/>
+</iter>
+<iter>
+<kw name="Read Row Excel" owner="LoginKeyword">
+<kw name="Read Excel Row" owner="ExcelLibrary">
+<msg time="2026-03-16T14:29:50.695278" level="INFO">${data} = ['TC3', None, 'Ballza01', 'ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษรชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<doc>Returns content of a row from the current sheet of the document.</doc>
+<status status="PASS" start="2026-03-16T14:29:50.695278" elapsed="0.000995"/>
+</kw>
+<return>
+<value>${data}</value>
+<status status="PASS" start="2026-03-16T14:29:50.696273" elapsed="0.000000"/>
+</return>
+<msg time="2026-03-16T14:29:50.698057" level="INFO">${data} = ['TC3', None, 'Ballza01', 'ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษรชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<status status="PASS" start="2026-03-16T14:29:50.694278" elapsed="0.003779"/>
+</kw>
+<kw name="Input Login Data" owner="LoginKeyword">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:29:50.703442" level="INFO">Fills the text 'None' in the given field.</msg>
+<arg>${usernameLogin}</arg>
+<arg>${data[1]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:50.700920" elapsed="0.338477"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:29:51.040758" level="INFO">Fills the text 'Ballza01' in the given field.</msg>
+<arg>${passwordLogin}</arg>
+<arg>${data[2]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:51.039397" elapsed="0.327079"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:29:51.366476" level="INFO">Clicks the element '//button[@id='loginBtn']'.</msg>
+<arg>${submitLogin}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:51.366476" elapsed="0.325756"/>
+</kw>
+<arg>${data}</arg>
+<status status="PASS" start="2026-03-16T14:29:50.699800" elapsed="0.993442"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:29:51.694244" level="INFO">${expected_result} = ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษรชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${expected_result}</var>
+<arg>${data[3]}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:29:51.693242" elapsed="0.001002"/>
+</kw>
+<kw name="Get Login Message" owner="LoginKeyword">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:29:51.696243" level="INFO">${actual} = </msg>
+<var>${actual}</var>
+<arg>${EMPTY}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:29:51.695246" elapsed="0.000997"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:51.706577" level="INFO">Waited for Element with selector //div[@id='usernameError'] at state visible</msg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:51.698065" elapsed="0.008512"/>
+</kw>
+<msg time="2026-03-16T14:29:51.706577" level="INFO">${username_error} = True</msg>
+<var>${username_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:51.698065" elapsed="0.010020"/>
+</kw>
+<if>
+<branch type="IF" condition="${username_error}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:29:51.734139" level="INFO">Text: 'ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร'</msg>
+<msg time="2026-03-16T14:29:51.734139" level="INFO">${text} = ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร</msg>
+<var>${text}</var>
+<arg>//div[@id='usernameError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:51.709138" elapsed="0.026015"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:29:51.736153" level="INFO">${actual} = ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:29:51.735153" elapsed="0.001000"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:51.708085" elapsed="0.028068"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:51.708085" elapsed="0.028068"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:52.202846" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-8.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-8.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:52.202846" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:52.202846" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</msg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:51.736153" elapsed="0.473914">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:29:52.211067" level="INFO">${password_error} = False</msg>
+<var>${password_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:51.736153" elapsed="0.474914"/>
+</kw>
+<if>
+<branch type="IF" condition="${password_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='passwordError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:52.212069" elapsed="0.001017"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:52.213626" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:52.211067" elapsed="0.002559"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:52.211067" elapsed="0.002559"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:52.223719" level="INFO">Waited for Element with selector //div[@id='errorAlert'] at state visible</msg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.214634" elapsed="0.010095"/>
+</kw>
+<msg time="2026-03-16T14:29:52.224729" level="INFO">${err_wrong} = True</msg>
+<var>${err_wrong}</var>
+<arg>Wait For Elements State</arg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.214634" elapsed="0.010095"/>
+</kw>
+<if>
+<branch type="IF" condition="${err_wrong}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:29:52.249589" level="INFO">Text: 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง'</msg>
+<msg time="2026-03-16T14:29:52.250572" level="INFO">${text} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${text}</var>
+<arg>${errorLoginmiss}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.226257" elapsed="0.024315"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:29:52.252077" level="INFO">${actual} = ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษรชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.250572" elapsed="0.002307"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:52.224729" elapsed="0.028150"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:52.224729" elapsed="0.029160"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:52.670823" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-9.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-9.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:52.673340" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:52.673340" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</msg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:52.255451" elapsed="0.423223">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:29:52.679675" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.253889" elapsed="0.425786"/>
+</kw>
+<if>
+<branch type="IF" condition="${login_success}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//h1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:52.679675" elapsed="0.001000"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:52.680675" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:52.679675" elapsed="0.001000"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:52.679675" elapsed="0.001000"/>
+</if>
+<return>
+<value>${actual}</value>
+<status status="PASS" start="2026-03-16T14:29:52.680675" elapsed="0.000000"/>
+</return>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${actual}' == ''</arg>
+<arg>Set Variable</arg>
+<arg>${actual}</arg>
+<arg>No message found</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:52.680675" elapsed="0.000000"/>
+</kw>
+<msg time="2026-03-16T14:29:52.682212" level="INFO">${actual_result} = ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษรชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual_result}</var>
+<status status="PASS" start="2026-03-16T14:29:51.695246" elapsed="0.986966"/>
+</kw>
+<kw name="Verify And Save Result" owner="LoginKeyword">
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>5</arg>
+<arg>${actual}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.682212" elapsed="0.001509"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.684731" elapsed="0.000000"/>
+</kw>
+<msg time="2026-03-16T14:29:52.684731" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Should Be Equal As Strings</arg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.683721" elapsed="0.001010"/>
+</kw>
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-03-16T14:29:52.684731" level="INFO">${result_text} = Pass</msg>
+<var>${result_text}</var>
+<arg>${status}</arg>
+<arg>Pass</arg>
+<arg>Fail</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.684731" elapsed="0.001509"/>
+</kw>
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>6</arg>
+<arg>${result_text}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.686240" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Row ${row}: ${result_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.686240" elapsed="0.001526"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>-----------------------------------</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.687766" elapsed="0.000000"/>
+</kw>
+<arg>${row}</arg>
+<arg>${expected_result}</arg>
+<arg>${actual_result}</arg>
+<status status="PASS" start="2026-03-16T14:29:52.682212" elapsed="0.005554"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:53.831991" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-10.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-10.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:53.831991" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:53.833000" level="FAIL">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</msg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:52.688773" elapsed="1.152371">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:29:53.842144" level="INFO">${is_success} = False</msg>
+<var>${is_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:52.688773" elapsed="1.153371"/>
+</kw>
+<if>
+<branch type="IF" condition="${is_success}">
+<kw name="Click Logout" owner="LoginKeyword">
+<status status="NOT RUN" start="2026-03-16T14:29:53.843146" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${is_success}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:53.844146" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:53.842144" elapsed="0.002002"/>
+</branch>
+<branch type="ELSE">
+<kw name="Reload" owner="Browser">
+<msg time="2026-03-16T14:29:54.197566" level="INFO">Reloaded page with options: {"waitUntil": "load"}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Reloads current active page.</doc>
+<status status="PASS" start="2026-03-16T14:29:53.844146" elapsed="0.354712"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:54.221929" level="INFO">Waited for Element with selector //input[@id='usernameInput'] at state visible</msg>
+<arg>${usernameLogin}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:54.199875" elapsed="0.023050"/>
+</kw>
+<kw name="Continue For Loop" owner="BuiltIn">
+<msg time="2026-03-16T14:29:54.223911" level="INFO">Continuing for loop from the next iteration.</msg>
+<doc>Skips the current FOR loop iteration and continues from the next.</doc>
+<status status="PASS" start="2026-03-16T14:29:54.222925" elapsed="0.000986"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:53.844146" elapsed="0.380783"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:53.842144" elapsed="0.382785"/>
+</if>
+<var name="${row}">4</var>
+<status status="PASS" start="2026-03-16T14:29:50.693265" elapsed="3.531664"/>
+</iter>
+<iter>
+<kw name="Read Row Excel" owner="LoginKeyword">
+<kw name="Read Excel Row" owner="ExcelLibrary">
+<msg time="2026-03-16T14:29:54.227789" level="INFO">${data} = ['TC4', 'Ballza01', 'Ball', 'รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไปชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<doc>Returns content of a row from the current sheet of the document.</doc>
+<status status="PASS" start="2026-03-16T14:29:54.227269" elapsed="0.001541"/>
+</kw>
+<return>
+<value>${data}</value>
+<status status="PASS" start="2026-03-16T14:29:54.228810" elapsed="0.000984"/>
+</return>
+<msg time="2026-03-16T14:29:54.229794" level="INFO">${data} = ['TC4', 'Ballza01', 'Ball', 'รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไปชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<status status="PASS" start="2026-03-16T14:29:54.226488" elapsed="0.003306"/>
+</kw>
+<kw name="Input Login Data" owner="LoginKeyword">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:29:54.234354" level="INFO">Fills the text 'Ballza01' in the given field.</msg>
+<arg>${usernameLogin}</arg>
+<arg>${data[1]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:54.232324" elapsed="0.324666"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:29:54.560080" level="INFO">Fills the text 'Ball' in the given field.</msg>
+<arg>${passwordLogin}</arg>
+<arg>${data[2]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:54.557754" elapsed="0.340206"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:29:54.899451" level="INFO">Clicks the element '//button[@id='loginBtn']'.</msg>
+<arg>${submitLogin}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:54.897960" elapsed="0.341845"/>
+</kw>
+<arg>${data}</arg>
+<status status="PASS" start="2026-03-16T14:29:54.230795" elapsed="1.010157"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:29:55.244056" level="INFO">${expected_result} = รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไปชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${expected_result}</var>
+<arg>${data[3]}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.240952" elapsed="0.003104"/>
+</kw>
+<kw name="Get Login Message" owner="LoginKeyword">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:29:55.249303" level="INFO">${actual} = </msg>
+<var>${actual}</var>
+<arg>${EMPTY}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.246556" elapsed="0.002747"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:55.724950" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-11.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-11.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:55.724950" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:55.725561" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</msg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:55.250979" elapsed="0.486425">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:29:55.737938" level="INFO">${username_error} = False</msg>
+<var>${username_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.249924" elapsed="0.488014"/>
+</kw>
+<if>
+<branch type="IF" condition="${username_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='usernameError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:55.739058" elapsed="0.000996"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:55.740054" elapsed="0.001898"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:55.737938" elapsed="0.004014"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:55.737938" elapsed="0.004014"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:55.754912" level="INFO">Waited for Element with selector //div[@id='passwordError'] at state visible</msg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.743060" elapsed="0.012864"/>
+</kw>
+<msg time="2026-03-16T14:29:55.756450" level="INFO">${password_error} = True</msg>
+<var>${password_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.741952" elapsed="0.014498"/>
+</kw>
+<if>
+<branch type="IF" condition="${password_error}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:29:55.794335" level="INFO">Text: 'รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป'</msg>
+<msg time="2026-03-16T14:29:55.795330" level="INFO">${text} = รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</msg>
+<var>${text}</var>
+<arg>//div[@id='passwordError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.758996" elapsed="0.036334"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:29:55.796320" level="INFO">${actual} = รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.796320" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:55.757988" elapsed="0.038332"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:55.756450" elapsed="0.039870"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:55.808114" level="INFO">Waited for Element with selector //div[@id='errorAlert'] at state visible</msg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.798969" elapsed="0.010183"/>
+</kw>
+<msg time="2026-03-16T14:29:55.809152" level="INFO">${err_wrong} = True</msg>
+<var>${err_wrong}</var>
+<arg>Wait For Elements State</arg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.797928" elapsed="0.011224"/>
+</kw>
+<if>
+<branch type="IF" condition="${err_wrong}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:29:55.834346" level="INFO">Text: 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง'</msg>
+<msg time="2026-03-16T14:29:55.834346" level="INFO">${text} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${text}</var>
+<arg>${errorLoginmiss}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.811131" elapsed="0.024215"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:29:55.836878" level="INFO">${actual} = รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไปชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.835346" elapsed="0.001532"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:55.810148" elapsed="0.027739"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:55.810148" elapsed="0.027739"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:56.588952" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-12.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-12.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:56.589926" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:56.589926" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</msg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:55.838916" elapsed="0.763031">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:29:56.601947" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:55.837887" elapsed="0.765063"/>
+</kw>
+<if>
+<branch type="IF" condition="${login_success}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//h1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:56.603948" elapsed="0.000000"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:56.603948" elapsed="0.001024"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:56.602950" elapsed="0.002022"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:56.602950" elapsed="0.002022"/>
+</if>
+<return>
+<value>${actual}</value>
+<status status="PASS" start="2026-03-16T14:29:56.604972" elapsed="0.000000"/>
+</return>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${actual}' == ''</arg>
+<arg>Set Variable</arg>
+<arg>${actual}</arg>
+<arg>No message found</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:56.604972" elapsed="0.000000"/>
+</kw>
+<msg time="2026-03-16T14:29:56.606507" level="INFO">${actual_result} = รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไปชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual_result}</var>
+<status status="PASS" start="2026-03-16T14:29:55.244944" elapsed="1.362280"/>
+</kw>
+<kw name="Verify And Save Result" owner="LoginKeyword">
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>5</arg>
+<arg>${actual}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:29:56.608773" elapsed="0.000988"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-03-16T14:29:56.610784" elapsed="0.002528"/>
+</kw>
+<msg time="2026-03-16T14:29:56.613312" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Should Be Equal As Strings</arg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:56.609761" elapsed="0.004565"/>
+</kw>
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-03-16T14:29:56.616327" level="INFO">${result_text} = Pass</msg>
+<var>${result_text}</var>
+<arg>${status}</arg>
+<arg>Pass</arg>
+<arg>Fail</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-03-16T14:29:56.614326" elapsed="0.003044"/>
+</kw>
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>6</arg>
+<arg>${result_text}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:29:56.617891" elapsed="0.001023"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Row ${row}: ${result_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:29:56.618914" elapsed="0.001003"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>-----------------------------------</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:29:56.620899" elapsed="0.001667"/>
+</kw>
+<arg>${row}</arg>
+<arg>${expected_result}</arg>
+<arg>${actual_result}</arg>
+<status status="PASS" start="2026-03-16T14:29:56.607746" elapsed="0.015330"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:57.736329" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-13.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-13.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:57.736329" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:57.737857" level="FAIL">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</msg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:56.623076" elapsed="1.119837">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:29:57.743876" level="INFO">${is_success} = False</msg>
+<var>${is_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:56.623076" elapsed="1.120800"/>
+</kw>
+<if>
+<branch type="IF" condition="${is_success}">
+<kw name="Click Logout" owner="LoginKeyword">
+<status status="NOT RUN" start="2026-03-16T14:29:57.745384" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${is_success}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:57.745384" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:57.743876" elapsed="0.001508"/>
+</branch>
+<branch type="ELSE">
+<kw name="Reload" owner="Browser">
+<msg time="2026-03-16T14:29:58.089533" level="INFO">Reloaded page with options: {"waitUntil": "load"}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Reloads current active page.</doc>
+<status status="PASS" start="2026-03-16T14:29:57.746395" elapsed="0.343138"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:58.113478" level="INFO">Waited for Element with selector //input[@id='usernameInput'] at state visible</msg>
+<arg>${usernameLogin}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:58.090548" elapsed="0.022930"/>
+</kw>
+<kw name="Continue For Loop" owner="BuiltIn">
+<msg time="2026-03-16T14:29:58.115040" level="INFO">Continuing for loop from the next iteration.</msg>
+<doc>Skips the current FOR loop iteration and continues from the next.</doc>
+<status status="PASS" start="2026-03-16T14:29:58.115040" elapsed="0.001724"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:57.745384" elapsed="0.371380"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:57.743876" elapsed="0.373904"/>
+</if>
+<var name="${row}">5</var>
+<status status="PASS" start="2026-03-16T14:29:54.224929" elapsed="3.892851"/>
+</iter>
+<iter>
+<kw name="Read Row Excel" owner="LoginKeyword">
+<kw name="Read Excel Row" owner="ExcelLibrary">
+<msg time="2026-03-16T14:29:58.121538" level="INFO">${data} = ['TC5', 'Ballza01', None, 'รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไปชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<doc>Returns content of a row from the current sheet of the document.</doc>
+<status status="PASS" start="2026-03-16T14:29:58.121538" elapsed="0.001435"/>
+</kw>
+<return>
+<value>${data}</value>
+<status status="PASS" start="2026-03-16T14:29:58.122973" elapsed="0.000917"/>
+</return>
+<msg time="2026-03-16T14:29:58.124888" level="INFO">${data} = ['TC5', 'Ballza01', None, 'รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไปชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<status status="PASS" start="2026-03-16T14:29:58.120325" elapsed="0.004563"/>
+</kw>
+<kw name="Input Login Data" owner="LoginKeyword">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:29:58.128783" level="INFO">Fills the text 'Ballza01' in the given field.</msg>
+<arg>${usernameLogin}</arg>
+<arg>${data[1]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:58.127163" elapsed="0.323534"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:29:58.454461" level="INFO">Fills the text 'None' in the given field.</msg>
+<arg>${passwordLogin}</arg>
+<arg>${data[2]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:58.451705" elapsed="0.329332"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:29:58.783067" level="INFO">Clicks the element '//button[@id='loginBtn']'.</msg>
+<arg>${submitLogin}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:58.782056" elapsed="0.339109"/>
+</kw>
+<arg>${data}</arg>
+<status status="PASS" start="2026-03-16T14:29:58.126400" elapsed="0.995335"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:29:59.124599" level="INFO">${expected_result} = รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไปชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${expected_result}</var>
+<arg>${data[3]}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.122288" elapsed="0.002858"/>
+</kw>
+<kw name="Get Login Message" owner="LoginKeyword">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:29:59.129806" level="INFO">${actual} = </msg>
+<var>${actual}</var>
+<arg>${EMPTY}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.127990" elapsed="0.001816"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:59.592870" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-14.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-14.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:29:59.593862" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:29:59.594865" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</msg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:59.131467" elapsed="0.472040">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:29:59.603507" level="INFO">${username_error} = False</msg>
+<var>${username_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.130370" elapsed="0.474136"/>
+</kw>
+<if>
+<branch type="IF" condition="${username_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='usernameError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:59.605501" elapsed="0.001004"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:29:59.606505" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:29:59.604506" elapsed="0.001999"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:59.604506" elapsed="0.001999"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:59.619020" level="INFO">Waited for Element with selector //div[@id='passwordError'] at state visible</msg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.608098" elapsed="0.012033"/>
+</kw>
+<msg time="2026-03-16T14:29:59.620131" level="INFO">${password_error} = True</msg>
+<var>${password_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.608098" elapsed="0.012033"/>
+</kw>
+<if>
+<branch type="IF" condition="${password_error}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:29:59.650336" level="INFO">Text: 'รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป'</msg>
+<msg time="2026-03-16T14:29:59.650336" level="INFO">${text} = รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</msg>
+<var>${text}</var>
+<arg>//div[@id='passwordError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.622135" elapsed="0.029194"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:29:59.652349" level="INFO">${actual} = รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.651329" elapsed="0.002006"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:59.621131" elapsed="0.032204"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:59.621131" elapsed="0.032204"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:29:59.659000" level="INFO">Waited for Element with selector //div[@id='errorAlert'] at state visible</msg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.654338" elapsed="0.005678"/>
+</kw>
+<msg time="2026-03-16T14:29:59.660016" level="INFO">${err_wrong} = True</msg>
+<var>${err_wrong}</var>
+<arg>Wait For Elements State</arg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.653335" elapsed="0.007483"/>
+</kw>
+<if>
+<branch type="IF" condition="${err_wrong}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:29:59.674507" level="INFO">Text: 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง'</msg>
+<msg time="2026-03-16T14:29:59.675506" level="INFO">${text} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${text}</var>
+<arg>${errorLoginmiss}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.660818" elapsed="0.014688"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:29:59.677184" level="INFO">${actual} = รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไปชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.675506" elapsed="0.001678"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:59.660818" elapsed="0.016888"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:29:59.660818" elapsed="0.016888"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:00.129253" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-15.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-15.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:00.130376" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:00.130376" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</msg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:29:59.677706" elapsed="0.462191">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:30:00.139897" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:29:59.677706" elapsed="0.463524"/>
+</kw>
+<if>
+<branch type="IF" condition="${login_success}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//h1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:00.142238" elapsed="0.001008"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:00.144270" elapsed="0.000986"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:00.141230" elapsed="0.004026"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:00.141230" elapsed="0.004026"/>
+</if>
+<return>
+<value>${actual}</value>
+<status status="PASS" start="2026-03-16T14:30:00.145256" elapsed="0.000997"/>
+</return>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${actual}' == ''</arg>
+<arg>Set Variable</arg>
+<arg>${actual}</arg>
+<arg>No message found</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:00.146253" elapsed="0.001300"/>
+</kw>
+<msg time="2026-03-16T14:30:00.148587" level="INFO">${actual_result} = รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไปชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual_result}</var>
+<status status="PASS" start="2026-03-16T14:29:59.126345" elapsed="1.022242"/>
+</kw>
+<kw name="Verify And Save Result" owner="LoginKeyword">
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>5</arg>
+<arg>${actual}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:30:00.150562" elapsed="0.001507"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-03-16T14:30:00.154603" elapsed="0.000000"/>
+</kw>
+<msg time="2026-03-16T14:30:00.156114" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Should Be Equal As Strings</arg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:00.153581" elapsed="0.002533"/>
+</kw>
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-03-16T14:30:00.158639" level="INFO">${result_text} = Pass</msg>
+<var>${result_text}</var>
+<arg>${status}</arg>
+<arg>Pass</arg>
+<arg>Fail</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-03-16T14:30:00.157123" elapsed="0.001516"/>
+</kw>
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>6</arg>
+<arg>${result_text}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:30:00.159655" elapsed="0.000984"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Row ${row}: ${result_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:30:00.160639" elapsed="0.002538"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>-----------------------------------</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:30:00.163177" elapsed="0.001861"/>
+</kw>
+<arg>${row}</arg>
+<arg>${expected_result}</arg>
+<arg>${actual_result}</arg>
+<status status="PASS" start="2026-03-16T14:30:00.149576" elapsed="0.015462"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:01.294923" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-16.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-16.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:01.296477" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:01.296477" level="FAIL">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</msg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:00.166596" elapsed="1.138319">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:30:01.304915" level="INFO">${is_success} = False</msg>
+<var>${is_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:00.165038" elapsed="1.141386"/>
+</kw>
+<if>
+<branch type="IF" condition="${is_success}">
+<kw name="Click Logout" owner="LoginKeyword">
+<status status="NOT RUN" start="2026-03-16T14:30:01.306424" elapsed="0.001616"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${is_success}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:01.308040" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:01.306424" elapsed="0.001616"/>
+</branch>
+<branch type="ELSE">
+<kw name="Reload" owner="Browser">
+<msg time="2026-03-16T14:30:01.652193" level="INFO">Reloaded page with options: {"waitUntil": "load"}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Reloads current active page.</doc>
+<status status="PASS" start="2026-03-16T14:30:01.309181" elapsed="0.343012"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:01.682884" level="INFO">Waited for Element with selector //input[@id='usernameInput'] at state visible</msg>
+<arg>${usernameLogin}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:30:01.653309" elapsed="0.030623"/>
+</kw>
+<kw name="Continue For Loop" owner="BuiltIn">
+<msg time="2026-03-16T14:30:01.684907" level="INFO">Continuing for loop from the next iteration.</msg>
+<doc>Skips the current FOR loop iteration and continues from the next.</doc>
+<status status="PASS" start="2026-03-16T14:30:01.683932" elapsed="0.000975"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:30:01.308040" elapsed="0.378392"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:01.306424" elapsed="0.380008"/>
+</if>
+<var name="${row}">6</var>
+<status status="PASS" start="2026-03-16T14:29:58.118302" elapsed="3.568130"/>
+</iter>
+<iter>
+<kw name="Read Row Excel" owner="LoginKeyword">
+<kw name="Read Excel Row" owner="ExcelLibrary">
+<msg time="2026-03-16T14:30:01.692254" level="INFO">${data} = ['TC6', 'Ballza00001', 'Ballza01', 'ยินดีต้อนรับสู่ ShaBu By กำนันไข่', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<doc>Returns content of a row from the current sheet of the document.</doc>
+<status status="PASS" start="2026-03-16T14:30:01.690262" elapsed="0.001992"/>
+</kw>
+<return>
+<value>${data}</value>
+<status status="PASS" start="2026-03-16T14:30:01.693268" elapsed="0.000978"/>
+</return>
+<msg time="2026-03-16T14:30:01.694246" level="INFO">${data} = ['TC6', 'Ballza00001', 'Ballza01', 'ยินดีต้อนรับสู่ ShaBu By กำนันไข่', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<status status="PASS" start="2026-03-16T14:30:01.688240" elapsed="0.006006"/>
+</kw>
+<kw name="Input Login Data" owner="LoginKeyword">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:30:01.699333" level="INFO">Fills the text 'Ballza00001' in the given field.</msg>
+<arg>${usernameLogin}</arg>
+<arg>${data[1]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:01.696797" elapsed="0.328702"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:30:02.028057" level="INFO">Fills the text 'Ballza01' in the given field.</msg>
+<arg>${passwordLogin}</arg>
+<arg>${data[2]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:02.026498" elapsed="0.324321"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:30:02.352800" level="INFO">Clicks the element '//button[@id='loginBtn']'.</msg>
+<arg>${submitLogin}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:02.351787" elapsed="0.358839"/>
+</kw>
+<arg>${data}</arg>
+<status status="PASS" start="2026-03-16T14:30:01.695250" elapsed="1.016910"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:30:02.713185" level="INFO">${expected_result} = ยินดีต้อนรับสู่ ShaBu By กำนันไข่</msg>
+<var>${expected_result}</var>
+<arg>${data[3]}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:30:02.712160" elapsed="0.001025"/>
+</kw>
+<kw name="Get Login Message" owner="LoginKeyword">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:30:02.716535" level="INFO">${actual} = </msg>
+<var>${actual}</var>
+<arg>${EMPTY}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:30:02.715181" elapsed="0.002978"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:03.135620" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-17.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-17.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:03.135620" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:03.136135" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</msg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:02.719171" elapsed="0.424688">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:30:03.143859" level="INFO">${username_error} = False</msg>
+<var>${username_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:02.718159" elapsed="0.426247"/>
+</kw>
+<if>
+<branch type="IF" condition="${username_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='usernameError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:03.145055" elapsed="0.000544"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:03.146120" elapsed="0.000567"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:03.144406" elapsed="0.002281"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:03.144406" elapsed="0.002281"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:03.567645" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-18.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-18.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:03.568763" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:03.568763" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</msg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:03.147862" elapsed="0.427311">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:30:03.575173" level="INFO">${password_error} = False</msg>
+<var>${password_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:03.147328" elapsed="0.427845"/>
+</kw>
+<if>
+<branch type="IF" condition="${password_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='passwordError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:03.576680" elapsed="0.000000"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:03.577687" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:03.576173" elapsed="0.001514"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:03.576173" elapsed="0.001514"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:03.585081" level="INFO">Waited for Element with selector //div[@id='errorAlert'] at state visible</msg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:30:03.578318" elapsed="0.006763"/>
+</kw>
+<msg time="2026-03-16T14:30:03.585081" level="INFO">${err_wrong} = True</msg>
+<var>${err_wrong}</var>
+<arg>Wait For Elements State</arg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:03.578318" elapsed="0.006763"/>
+</kw>
+<if>
+<branch type="IF" condition="${err_wrong}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:30:03.607662" level="INFO">Text: 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง'</msg>
+<msg time="2026-03-16T14:30:03.608674" level="INFO">${text} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${text}</var>
+<arg>${errorLoginmiss}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:03.586569" elapsed="0.022105"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:30:03.609671" level="INFO">${actual} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:30:03.608674" elapsed="0.000997"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:30:03.586061" elapsed="0.023610"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:03.586061" elapsed="0.023610"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:04.041110" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-19.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-19.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:04.041110" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:04.042112" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</msg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:03.610671" elapsed="0.439159">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:30:04.050920" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:03.609671" elapsed="0.441249"/>
+</kw>
+<if>
+<branch type="IF" condition="${login_success}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//h1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:04.053032" elapsed="0.000000"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:04.054046" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:04.050920" elapsed="0.003764"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:04.050920" elapsed="0.003764"/>
+</if>
+<return>
+<value>${actual}</value>
+<status status="PASS" start="2026-03-16T14:30:04.054684" elapsed="0.000000"/>
+</return>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${actual}' == ''</arg>
+<arg>Set Variable</arg>
+<arg>${actual}</arg>
+<arg>No message found</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:04.055218" elapsed="0.000000"/>
+</kw>
+<msg time="2026-03-16T14:30:04.055218" level="INFO">${actual_result} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual_result}</var>
+<status status="PASS" start="2026-03-16T14:30:02.714182" elapsed="1.341036"/>
+</kw>
+<kw name="Verify And Save Result" owner="LoginKeyword">
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>5</arg>
+<arg>${actual}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:30:04.056105" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<msg time="2026-03-16T14:30:04.058699" level="FAIL">ยินดีต้อนรับสู่ ShaBu By กำนันไข่ != ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="FAIL" start="2026-03-16T14:30:04.057684" elapsed="0.006548">ยินดีต้อนรับสู่ ShaBu By กำนันไข่ != ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</status>
+</kw>
+<msg time="2026-03-16T14:30:04.064232" level="INFO">${status} = False</msg>
+<var>${status}</var>
+<arg>Should Be Equal As Strings</arg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:04.057684" elapsed="0.006548"/>
+</kw>
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-03-16T14:30:04.066309" level="INFO">${result_text} = Fail</msg>
+<var>${result_text}</var>
+<arg>${status}</arg>
+<arg>Pass</arg>
+<arg>Fail</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-03-16T14:30:04.065784" elapsed="0.000525"/>
+</kw>
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>6</arg>
+<arg>${result_text}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:30:04.066309" elapsed="0.002174"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Row ${row}: ${result_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:30:04.068483" elapsed="0.001006"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>-----------------------------------</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:30:04.069489" elapsed="0.001012"/>
+</kw>
+<arg>${row}</arg>
+<arg>${expected_result}</arg>
+<arg>${actual_result}</arg>
+<status status="PASS" start="2026-03-16T14:30:04.056105" elapsed="0.014396"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:05.200064" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-20.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-20.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:05.201213" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:05.202037" level="FAIL">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</msg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:04.070501" elapsed="1.141452">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:30:05.212949" level="INFO">${is_success} = False</msg>
+<var>${is_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:04.070501" elapsed="1.142448"/>
+</kw>
+<if>
+<branch type="IF" condition="${is_success}">
+<kw name="Click Logout" owner="LoginKeyword">
+<status status="NOT RUN" start="2026-03-16T14:30:05.215047" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${is_success}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:05.216040" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:05.214039" elapsed="0.002527"/>
+</branch>
+<branch type="ELSE">
+<kw name="Reload" owner="Browser">
+<msg time="2026-03-16T14:30:05.565104" level="INFO">Reloaded page with options: {"waitUntil": "load"}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Reloads current active page.</doc>
+<status status="PASS" start="2026-03-16T14:30:05.216566" elapsed="0.349061"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:05.584120" level="INFO">Waited for Element with selector //input[@id='usernameInput'] at state visible</msg>
+<arg>${usernameLogin}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:30:05.565627" elapsed="0.019488"/>
+</kw>
+<kw name="Continue For Loop" owner="BuiltIn">
+<msg time="2026-03-16T14:30:05.586115" level="INFO">Continuing for loop from the next iteration.</msg>
+<doc>Skips the current FOR loop iteration and continues from the next.</doc>
+<status status="PASS" start="2026-03-16T14:30:05.586115" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:30:05.216566" elapsed="0.369549"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:05.214039" elapsed="0.373669"/>
+</if>
+<var name="${row}">7</var>
+<status status="PASS" start="2026-03-16T14:30:01.686432" elapsed="3.901276"/>
+</iter>
+<iter>
+<kw name="Read Row Excel" owner="LoginKeyword">
+<kw name="Read Excel Row" owner="ExcelLibrary">
+<msg time="2026-03-16T14:30:05.590233" level="INFO">${data} = ['TC7', 'Ballza01', 'Ballza000001', 'ยินดีต้อนรับสู่ ShaBu By กำนันไข่', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<doc>Returns content of a row from the current sheet of the document.</doc>
+<status status="PASS" start="2026-03-16T14:30:05.589232" elapsed="0.001001"/>
+</kw>
+<return>
+<value>${data}</value>
+<status status="PASS" start="2026-03-16T14:30:05.590233" elapsed="0.002005"/>
+</return>
+<msg time="2026-03-16T14:30:05.592238" level="INFO">${data} = ['TC7', 'Ballza01', 'Ballza000001', 'ยินดีต้อนรับสู่ ShaBu By กำนันไข่', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<status status="PASS" start="2026-03-16T14:30:05.588227" elapsed="0.005007"/>
+</kw>
+<kw name="Input Login Data" owner="LoginKeyword">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:30:05.596255" level="INFO">Fills the text 'Ballza01' in the given field.</msg>
+<arg>${usernameLogin}</arg>
+<arg>${data[1]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:05.594233" elapsed="0.327870"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:30:05.924112" level="INFO">Fills the text 'Ballza000001' in the given field.</msg>
+<arg>${passwordLogin}</arg>
+<arg>${data[2]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:05.922103" elapsed="0.326955"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:30:06.251514" level="INFO">Clicks the element '//button[@id='loginBtn']'.</msg>
+<arg>${submitLogin}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:06.249707" elapsed="0.385388"/>
+</kw>
+<arg>${data}</arg>
+<status status="PASS" start="2026-03-16T14:30:05.593234" elapsed="1.041861"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:30:06.637768" level="INFO">${expected_result} = ยินดีต้อนรับสู่ ShaBu By กำนันไข่</msg>
+<var>${expected_result}</var>
+<arg>${data[3]}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:30:06.636104" elapsed="0.002673"/>
+</kw>
+<kw name="Get Login Message" owner="LoginKeyword">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:30:06.642286" level="INFO">${actual} = </msg>
+<var>${actual}</var>
+<arg>${EMPTY}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:30:06.641778" elapsed="0.002048"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:07.089468" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-21.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-21.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:07.090431" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:07.090431" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</msg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:06.644843" elapsed="0.458107">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:30:07.102950" level="INFO">${username_error} = False</msg>
+<var>${username_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:06.643826" elapsed="0.460506"/>
+</kw>
+<if>
+<branch type="IF" condition="${username_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='usernameError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:07.104841" elapsed="0.001601"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:07.106442" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:07.104841" elapsed="0.001601"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:07.104332" elapsed="0.002110"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:07.832396" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-22.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-22.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:07.833411" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:07.834281" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</msg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:07.108045" elapsed="0.734522">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:30:07.842567" level="INFO">${password_error} = False</msg>
+<var>${password_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:07.106442" elapsed="0.736125"/>
+</kw>
+<if>
+<branch type="IF" condition="${password_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='passwordError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:07.844576" elapsed="0.000000"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:07.844576" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:07.843577" elapsed="0.000999"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:07.843577" elapsed="0.000999"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:07.854554" level="INFO">Waited for Element with selector //div[@id='errorAlert'] at state visible</msg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:30:07.846090" elapsed="0.008464"/>
+</kw>
+<msg time="2026-03-16T14:30:07.856114" level="INFO">${err_wrong} = True</msg>
+<var>${err_wrong}</var>
+<arg>Wait For Elements State</arg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:07.844576" elapsed="0.011538"/>
+</kw>
+<if>
+<branch type="IF" condition="${err_wrong}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:30:07.892767" level="INFO">Text: 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง'</msg>
+<msg time="2026-03-16T14:30:07.893389" level="INFO">${text} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${text}</var>
+<arg>${errorLoginmiss}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:07.857764" elapsed="0.035625"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:30:07.895074" level="INFO">${actual} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:30:07.893389" elapsed="0.001685"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:30:07.856114" elapsed="0.039971"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:07.856114" elapsed="0.039971"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:08.332124" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-23.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-23.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:08.332124" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:08.332700" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</msg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:07.897320" elapsed="0.444344">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:30:08.342674" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:07.896085" elapsed="0.446934"/>
+</kw>
+<if>
+<branch type="IF" condition="${login_success}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//h1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:08.344308" elapsed="0.000599"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:08.345482" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:08.343594" elapsed="0.002832"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:08.343594" elapsed="0.002832"/>
+</if>
+<return>
+<value>${actual}</value>
+<status status="PASS" start="2026-03-16T14:30:08.346426" elapsed="0.000588"/>
+</return>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${actual}' == ''</arg>
+<arg>Set Variable</arg>
+<arg>${actual}</arg>
+<arg>No message found</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:08.347014" elapsed="0.000558"/>
+</kw>
+<msg time="2026-03-16T14:30:08.348094" level="INFO">${actual_result} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual_result}</var>
+<status status="PASS" start="2026-03-16T14:30:06.639779" elapsed="1.709088"/>
+</kw>
+<kw name="Verify And Save Result" owner="LoginKeyword">
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>5</arg>
+<arg>${actual}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:30:08.350560" elapsed="0.000578"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<msg time="2026-03-16T14:30:08.353336" level="FAIL">ยินดีต้อนรับสู่ ShaBu By กำนันไข่ != ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="FAIL" start="2026-03-16T14:30:08.352205" elapsed="0.005608">ยินดีต้อนรับสู่ ShaBu By กำนันไข่ != ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</status>
+</kw>
+<msg time="2026-03-16T14:30:08.358839" level="INFO">${status} = False</msg>
+<var>${status}</var>
+<arg>Should Be Equal As Strings</arg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:08.351687" elapsed="0.007152"/>
+</kw>
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-03-16T14:30:08.360822" level="INFO">${result_text} = Fail</msg>
+<var>${result_text}</var>
+<arg>${status}</arg>
+<arg>Pass</arg>
+<arg>Fail</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-03-16T14:30:08.358839" elapsed="0.001983"/>
+</kw>
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>6</arg>
+<arg>${result_text}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:30:08.360822" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Row ${row}: ${result_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:30:08.360822" elapsed="0.002444"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>-----------------------------------</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:30:08.364065" elapsed="0.000563"/>
+</kw>
+<arg>${row}</arg>
+<arg>${expected_result}</arg>
+<arg>${actual_result}</arg>
+<status status="PASS" start="2026-03-16T14:30:08.349379" elapsed="0.015249"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:09.476513" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-24.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-24.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:09.476513" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:09.476513" level="FAIL">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</msg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:08.364628" elapsed="1.118888">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:30:09.483516" level="INFO">${is_success} = False</msg>
+<var>${is_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:08.364628" elapsed="1.118888"/>
+</kw>
+<if>
+<branch type="IF" condition="${is_success}">
+<kw name="Click Logout" owner="LoginKeyword">
+<status status="NOT RUN" start="2026-03-16T14:30:09.484890" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${is_success}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:09.484890" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:09.484383" elapsed="0.000507"/>
+</branch>
+<branch type="ELSE">
+<kw name="Reload" owner="Browser">
+<msg time="2026-03-16T14:30:09.825432" level="INFO">Reloaded page with options: {"waitUntil": "load"}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Reloads current active page.</doc>
+<status status="PASS" start="2026-03-16T14:30:09.486417" elapsed="0.340017"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:09.849990" level="INFO">Waited for Element with selector //input[@id='usernameInput'] at state visible</msg>
+<arg>${usernameLogin}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:30:09.826968" elapsed="0.024026"/>
+</kw>
+<kw name="Continue For Loop" owner="BuiltIn">
+<msg time="2026-03-16T14:30:09.852503" level="INFO">Continuing for loop from the next iteration.</msg>
+<doc>Skips the current FOR loop iteration and continues from the next.</doc>
+<status status="PASS" start="2026-03-16T14:30:09.850994" elapsed="0.001509"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:30:09.484890" elapsed="0.367613"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:09.484383" elapsed="0.368120"/>
+</if>
+<var name="${row}">8</var>
+<status status="PASS" start="2026-03-16T14:30:05.587708" elapsed="4.264795"/>
+</iter>
+<iter>
+<kw name="Read Row Excel" owner="LoginKeyword">
+<kw name="Read Excel Row" owner="ExcelLibrary">
+<msg time="2026-03-16T14:30:09.854512" level="INFO">${data} = ['TC8', 'Ballza00001', 'Ballza01', 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<doc>Returns content of a row from the current sheet of the document.</doc>
+<status status="PASS" start="2026-03-16T14:30:09.854512" elapsed="0.000000"/>
+</kw>
+<return>
+<value>${data}</value>
+<status status="PASS" start="2026-03-16T14:30:09.855523" elapsed="0.000000"/>
+</return>
+<msg time="2026-03-16T14:30:09.856286" level="INFO">${data} = ['TC8', 'Ballza00001', 'Ballza01', 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<status status="PASS" start="2026-03-16T14:30:09.853509" elapsed="0.002777"/>
+</kw>
+<kw name="Input Login Data" owner="LoginKeyword">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:30:09.858699" level="INFO">Fills the text 'Ballza00001' in the given field.</msg>
+<arg>${usernameLogin}</arg>
+<arg>${data[1]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:09.856286" elapsed="0.327819"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:30:10.185816" level="INFO">Fills the text 'Ballza01' in the given field.</msg>
+<arg>${passwordLogin}</arg>
+<arg>${data[2]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:10.184105" elapsed="0.324647"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:30:10.509750" level="INFO">Clicks the element '//button[@id='loginBtn']'.</msg>
+<arg>${submitLogin}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:10.508752" elapsed="0.350961"/>
+</kw>
+<arg>${data}</arg>
+<status status="PASS" start="2026-03-16T14:30:09.856286" elapsed="1.004442"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:30:10.863764" level="INFO">${expected_result} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${expected_result}</var>
+<arg>${data[3]}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:30:10.860728" elapsed="0.003036"/>
+</kw>
+<kw name="Get Login Message" owner="LoginKeyword">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:30:10.866272" level="INFO">${actual} = </msg>
+<var>${actual}</var>
+<arg>${EMPTY}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:30:10.865744" elapsed="0.000528"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:11.313583" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-25.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-25.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:11.314583" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:11.314583" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</msg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:10.867370" elapsed="0.461341">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:30:11.329715" level="INFO">${username_error} = False</msg>
+<var>${username_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:10.866844" elapsed="0.463380"/>
+</kw>
+<if>
+<branch type="IF" condition="${username_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='usernameError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:11.331797" elapsed="0.001014"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:11.332811" elapsed="0.001511"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:11.330224" elapsed="0.005116"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:11.330224" elapsed="0.005116"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:11.748886" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-26.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-26.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:11.748886" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:11.749446" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</msg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:11.336447" elapsed="0.421246">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:30:11.757693" level="INFO">${password_error} = False</msg>
+<var>${password_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:11.335340" elapsed="0.422888"/>
+</kw>
+<if>
+<branch type="IF" condition="${password_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='passwordError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:11.759339" elapsed="0.000547"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:11.759886" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:11.758777" elapsed="0.001654"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:11.758777" elapsed="0.001654"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:11.770431" level="INFO">Waited for Element with selector //div[@id='errorAlert'] at state visible</msg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:30:11.760964" elapsed="0.010011"/>
+</kw>
+<msg time="2026-03-16T14:30:11.771509" level="INFO">${err_wrong} = True</msg>
+<var>${err_wrong}</var>
+<arg>Wait For Elements State</arg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:11.760431" elapsed="0.011608"/>
+</kw>
+<if>
+<branch type="IF" condition="${err_wrong}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:30:11.799072" level="INFO">Text: 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง'</msg>
+<msg time="2026-03-16T14:30:11.800069" level="INFO">${text} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${text}</var>
+<arg>${errorLoginmiss}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:11.772607" elapsed="0.027462"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:30:11.801057" level="INFO">${actual} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:30:11.800069" elapsed="0.000988"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:30:11.772039" elapsed="0.029018"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:11.772039" elapsed="0.029018"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:12.228669" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-27.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-27.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:12.228669" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:12.230177" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</msg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:11.802530" elapsed="0.435117">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:30:12.238218" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:11.802023" elapsed="0.436768"/>
+</kw>
+<if>
+<branch type="IF" condition="${login_success}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//h1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:12.240482" elapsed="0.000000"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:12.240482" elapsed="0.000669"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:12.239341" elapsed="0.001810"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:12.239341" elapsed="0.002370"/>
+</if>
+<return>
+<value>${actual}</value>
+<status status="PASS" start="2026-03-16T14:30:12.241711" elapsed="0.000000"/>
+</return>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${actual}' == ''</arg>
+<arg>Set Variable</arg>
+<arg>${actual}</arg>
+<arg>No message found</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:12.242508" elapsed="0.000000"/>
+</kw>
+<msg time="2026-03-16T14:30:12.243033" level="INFO">${actual_result} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual_result}</var>
+<status status="PASS" start="2026-03-16T14:30:10.864637" elapsed="1.378396"/>
+</kw>
+<kw name="Verify And Save Result" owner="LoginKeyword">
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>5</arg>
+<arg>${actual}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:30:12.244788" elapsed="0.001200"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-03-16T14:30:12.246544" elapsed="0.001167"/>
+</kw>
+<msg time="2026-03-16T14:30:12.247711" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Should Be Equal As Strings</arg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:12.245988" elapsed="0.001723"/>
+</kw>
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-03-16T14:30:12.248881" level="INFO">${result_text} = Pass</msg>
+<var>${result_text}</var>
+<arg>${status}</arg>
+<arg>Pass</arg>
+<arg>Fail</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-03-16T14:30:12.248309" elapsed="0.001128"/>
+</kw>
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>6</arg>
+<arg>${result_text}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:30:12.250007" elapsed="0.001099"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Row ${row}: ${result_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:30:12.251647" elapsed="0.001153"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>-----------------------------------</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:30:12.252800" elapsed="0.000587"/>
+</kw>
+<arg>${row}</arg>
+<arg>${expected_result}</arg>
+<arg>${actual_result}</arg>
+<status status="PASS" start="2026-03-16T14:30:12.243033" elapsed="0.010915"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:13.376477" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-28.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-28.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:13.376477" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:13.378107" level="FAIL">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</msg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:12.254507" elapsed="1.132789">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:30:13.387815" level="INFO">${is_success} = False</msg>
+<var>${is_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:12.253948" elapsed="1.133867"/>
+</kw>
+<if>
+<branch type="IF" condition="${is_success}">
+<kw name="Click Logout" owner="LoginKeyword">
+<status status="NOT RUN" start="2026-03-16T14:30:13.389515" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${is_success}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:13.389515" elapsed="0.000765"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:13.388387" elapsed="0.001893"/>
+</branch>
+<branch type="ELSE">
+<kw name="Reload" owner="Browser">
+<msg time="2026-03-16T14:30:13.734920" level="INFO">Reloaded page with options: {"waitUntil": "load"}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Reloads current active page.</doc>
+<status status="PASS" start="2026-03-16T14:30:13.390280" elapsed="0.344640"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:13.756050" level="INFO">Waited for Element with selector //input[@id='usernameInput'] at state visible</msg>
+<arg>${usernameLogin}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:30:13.734920" elapsed="0.022692"/>
+</kw>
+<kw name="Continue For Loop" owner="BuiltIn">
+<msg time="2026-03-16T14:30:13.758645" level="INFO">Continuing for loop from the next iteration.</msg>
+<doc>Skips the current FOR loop iteration and continues from the next.</doc>
+<status status="PASS" start="2026-03-16T14:30:13.757612" elapsed="0.002048"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:30:13.390280" elapsed="0.369380"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:13.387815" elapsed="0.371845"/>
+</if>
+<var name="${row}">9</var>
+<status status="PASS" start="2026-03-16T14:30:09.852503" elapsed="3.907157"/>
+</iter>
+<iter>
+<kw name="Read Row Excel" owner="LoginKeyword">
+<kw name="Read Excel Row" owner="ExcelLibrary">
+<msg time="2026-03-16T14:30:13.762409" level="INFO">${data} = ['TC9', 'Ballza01', 'Ballza000001', 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<doc>Returns content of a row from the current sheet of the document.</doc>
+<status status="PASS" start="2026-03-16T14:30:13.761903" elapsed="0.000506"/>
+</kw>
+<return>
+<value>${data}</value>
+<status status="PASS" start="2026-03-16T14:30:13.762409" elapsed="0.001012"/>
+</return>
+<msg time="2026-03-16T14:30:13.763421" level="INFO">${data} = ['TC9', 'Ballza01', 'Ballza000001', 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง', None, None]</msg>
+<var>${data}</var>
+<arg>${row}</arg>
+<status status="PASS" start="2026-03-16T14:30:13.761030" elapsed="0.002391"/>
+</kw>
+<kw name="Input Login Data" owner="LoginKeyword">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:30:13.766556" level="INFO">Fills the text 'Ballza01' in the given field.</msg>
+<arg>${usernameLogin}</arg>
+<arg>${data[1]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:13.764946" elapsed="0.326003"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-03-16T14:30:14.094527" level="INFO">Fills the text 'Ballza000001' in the given field.</msg>
+<arg>${passwordLogin}</arg>
+<arg>${data[2]}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:14.091971" elapsed="0.336757"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:30:14.429858" level="INFO">Clicks the element '//button[@id='loginBtn']'.</msg>
+<arg>${submitLogin}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:14.429297" elapsed="0.352308"/>
+</kw>
+<arg>${data}</arg>
+<status status="PASS" start="2026-03-16T14:30:13.764419" elapsed="1.017731"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:30:14.783701" level="INFO">${expected_result} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${expected_result}</var>
+<arg>${data[3]}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:30:14.782150" elapsed="0.001551"/>
+</kw>
+<kw name="Get Login Message" owner="LoginKeyword">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T14:30:14.786901" level="INFO">${actual} = </msg>
+<var>${actual}</var>
+<arg>${EMPTY}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T14:30:14.785744" elapsed="0.001911"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:15.210073" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-29.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-29.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:15.210073" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:15.210722" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</msg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:14.788374" elapsed="0.427902">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'usernameError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="usernameError" class="error-message"&gt;ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:30:15.216784" level="INFO">${username_error} = False</msg>
+<var>${username_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='usernameError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:14.787655" elapsed="0.429129"/>
+</kw>
+<if>
+<branch type="IF" condition="${username_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='usernameError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:15.217791" elapsed="0.001009"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:15.218800" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:15.217791" elapsed="0.001009"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:15.217791" elapsed="0.001009"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:15.647930" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-30.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-30.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:15.647930" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:15.647930" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</msg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:15.218800" elapsed="0.435974">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//div[@id=\'passwordError\']') to be visible
+    5 × locator resolved to hidden &lt;div id="passwordError" class="error-message"&gt;รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป&lt;/div&gt;
+</status>
+</kw>
+<msg time="2026-03-16T14:30:15.654774" level="INFO">${password_error} = False</msg>
+<var>${password_error}</var>
+<arg>Wait For Elements State</arg>
+<arg>//div[@id='passwordError']</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:15.218800" elapsed="0.435974"/>
+</kw>
+<if>
+<branch type="IF" condition="${password_error}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//div[@id='passwordError']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:15.656390" elapsed="0.000000"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:15.656390" elapsed="0.001534"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:15.656390" elapsed="0.001534"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:15.656390" elapsed="0.001534"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:15.665458" level="INFO">Waited for Element with selector //div[@id='errorAlert'] at state visible</msg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:30:15.659052" elapsed="0.007415"/>
+</kw>
+<msg time="2026-03-16T14:30:15.666467" level="INFO">${err_wrong} = True</msg>
+<var>${err_wrong}</var>
+<arg>Wait For Elements State</arg>
+<arg>${errorLoginmiss}</arg>
+<arg>visible</arg>
+<arg>0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:15.657924" elapsed="0.008543"/>
+</kw>
+<if>
+<branch type="IF" condition="${err_wrong}">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-16T14:30:15.690063" level="INFO">Text: 'ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง'</msg>
+<msg time="2026-03-16T14:30:15.690063" level="INFO">${text} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${text}</var>
+<arg>${errorLoginmiss}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:30:15.666975" elapsed="0.023786"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-03-16T14:30:15.691316" level="INFO">${actual} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-03-16T14:30:15.691316" elapsed="0.001008"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:30:15.666975" elapsed="0.025349"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:15.666975" elapsed="0.025349"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:16.119029" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-31.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-31.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:16.120015" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:16.120015" level="FAIL">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</msg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:15.693161" elapsed="0.434677">TimeoutError: locator.waitFor: Timeout 300ms exceeded.
+Call log:
+  - waiting for locator('//a[@class=\'logout-btn\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:30:16.127838" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>${loguotBTU}</arg>
+<arg>visible</arg>
+<arg>timeout=0.3s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:15.692654" elapsed="0.436194"/>
+</kw>
+<if>
+<branch type="IF" condition="${login_success}">
+<kw name="Get Text" owner="Browser">
+<var>${text}</var>
+<arg>//h1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:16.130174" elapsed="0.000000"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<var>${actual}</var>
+<arg>SEPARATOR=</arg>
+<arg>${actual}</arg>
+<arg>${text}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:16.131185" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:16.128848" elapsed="0.002337"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:16.128848" elapsed="0.002337"/>
+</if>
+<return>
+<value>${actual}</value>
+<status status="PASS" start="2026-03-16T14:30:16.131185" elapsed="0.000995"/>
+</return>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${actual}' == ''</arg>
+<arg>Set Variable</arg>
+<arg>${actual}</arg>
+<arg>No message found</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:16.132180" elapsed="0.000000"/>
+</kw>
+<msg time="2026-03-16T14:30:16.133186" level="INFO">${actual_result} = ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</msg>
+<var>${actual_result}</var>
+<status status="PASS" start="2026-03-16T14:30:14.784761" elapsed="1.348425"/>
+</kw>
+<kw name="Verify And Save Result" owner="LoginKeyword">
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>5</arg>
+<arg>${actual}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:30:16.135185" elapsed="0.001014"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-03-16T14:30:16.136738" elapsed="0.001012"/>
+</kw>
+<msg time="2026-03-16T14:30:16.137750" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Should Be Equal As Strings</arg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:16.136738" elapsed="0.002019"/>
+</kw>
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-03-16T14:30:16.139777" level="INFO">${result_text} = Pass</msg>
+<var>${result_text}</var>
+<arg>${status}</arg>
+<arg>Pass</arg>
+<arg>Fail</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-03-16T14:30:16.138757" elapsed="0.001020"/>
+</kw>
+<kw name="Write Excel Cell" owner="ExcelLibrary">
+<arg>${row}</arg>
+<arg>6</arg>
+<arg>${result_text}</arg>
+<doc>Writes value to the cell.</doc>
+<status status="PASS" start="2026-03-16T14:30:16.139777" elapsed="0.001519"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Row ${row}: ${result_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:30:16.141296" elapsed="0.001004"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>-----------------------------------</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T14:30:16.142300" elapsed="0.001000"/>
+</kw>
+<arg>${row}</arg>
+<arg>${expected_result}</arg>
+<arg>${actual_result}</arg>
+<status status="PASS" start="2026-03-16T14:30:16.134201" elapsed="0.009099"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:17.264268" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-32.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-32.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-16T14:30:17.264268" level="INFO">See also file:///C:/ProjectAutomate%20Test/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:30:17.265263" level="FAIL">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</msg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-03-16T14:30:16.144323" elapsed="1.133254">TimeoutError: locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible
+</status>
+</kw>
+<msg time="2026-03-16T14:30:17.278673" level="INFO">${is_success} = False</msg>
+<var>${is_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>//img[@alt='ShaBu Logo']</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-16T14:30:16.143300" elapsed="1.136345"/>
+</kw>
+<if>
+<branch type="IF" condition="${is_success}">
+<kw name="Click Logout" owner="LoginKeyword">
+<status status="NOT RUN" start="2026-03-16T14:30:17.280694" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${is_success}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-03-16T14:30:17.282310" elapsed="0.001047"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:30:17.279645" elapsed="0.003712"/>
+</branch>
+<branch type="ELSE">
+<kw name="Reload" owner="Browser">
+<msg time="2026-03-16T14:30:17.632109" level="INFO">Reloaded page with options: {"waitUntil": "load"}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Reloads current active page.</doc>
+<status status="PASS" start="2026-03-16T14:30:17.284326" elapsed="0.347783"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-03-16T14:30:17.663183" level="INFO">Waited for Element with selector //input[@id='usernameInput'] at state visible</msg>
+<arg>${usernameLogin}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-03-16T14:30:17.632109" elapsed="0.031588"/>
+</kw>
+<kw name="Continue For Loop" owner="BuiltIn">
+<msg time="2026-03-16T14:30:17.664711" level="INFO">Continuing for loop from the next iteration.</msg>
+<doc>Skips the current FOR loop iteration and continues from the next.</doc>
+<status status="PASS" start="2026-03-16T14:30:17.663697" elapsed="0.001014"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:30:17.283357" elapsed="0.381354"/>
+</branch>
+<status status="PASS" start="2026-03-16T14:30:17.279645" elapsed="0.385066"/>
+</if>
+<var name="${row}">10</var>
+<status status="PASS" start="2026-03-16T14:30:13.759660" elapsed="3.905051"/>
+</iter>
+<var>${row}</var>
+<value>2</value>
+<value>11</value>
+<status status="PASS" start="2026-03-16T14:29:42.692353" elapsed="34.972358"/>
+</for>
+<status status="PASS" start="2026-03-16T14:29:41.840981" elapsed="35.825374"/>
+</test>
+<kw name="Run Keywords" owner="BuiltIn" type="TEARDOWN">
+<kw name="Excel Close" owner="LoginKeyword">
+<kw name="Save Excel Document" owner="ExcelLibrary">
+<arg>${TABLE}</arg>
+<doc>Saves the current document to disk.</doc>
+<status status="PASS" start="2026-03-16T14:30:17.696592" elapsed="0.019541"/>
+</kw>
+<kw name="Close Current Excel Document" owner="ExcelLibrary">
+<doc>Closes current document.</doc>
+<status status="PASS" start="2026-03-16T14:30:17.716133" elapsed="0.001359"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:30:17.695089" elapsed="0.022403"/>
+</kw>
+<kw name="Close page1" owner="LoginKeyword">
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-03-16T14:30:18.026845" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-16T14:30:17.718594" elapsed="0.309265"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:30:17.718017" elapsed="0.309842"/>
+</kw>
+<arg>Excel Close</arg>
+<arg>AND</arg>
+<arg>Close page1</arg>
+<doc>Executes all the given keywords in a sequence.</doc>
+<status status="PASS" start="2026-03-16T14:30:17.694082" elapsed="0.333777"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:29:39.049770" elapsed="38.978089"/>
+</suite>
+<status status="PASS" start="2026-03-16T14:29:39.044185" elapsed="39.001051"/>
+</suite>
+<status status="PASS" start="2026-03-16T14:29:39.015204" elapsed="39.034204"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="ProjectAutomate Test" id="s1" pass="1" fail="0" skip="0">ProjectAutomate Test</stat>
+<stat name="Testcase" id="s1-s1" pass="1" fail="0" skip="0">ProjectAutomate Test.Testcase</stat>
+<stat name="LoginTestcase" id="s1-s1-s1" pass="1" fail="0" skip="0">ProjectAutomate Test.Testcase.LoginTestcase</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

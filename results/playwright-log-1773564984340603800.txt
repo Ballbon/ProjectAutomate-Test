@@ -1,0 +1,26 @@
+{"level":30,"time":"2026-03-15T08:56:26.637Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"Listening on 127.0.0.1:9424"}
+{"level":30,"time":"2026-03-15T08:56:26.822Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-03-15T08:56:27.142Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"Adding browser to stack: chromium, version: 141.0.7390.37"}
+{"level":30,"time":"2026-03-15T08:56:27.142Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-03-15T08:56:27.143Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"End of node method newBrowser"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at takeScreenshot (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11152:3)
+    at PlaywrightServer.takeScreenshot (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-03-15T08:56:27.164Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-15T08:56:27.164Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-03-15T08:56:27.249Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-15T08:56:27.249Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-15T08:56:27.267Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-15T08:56:27.268Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-15T08:56:27.716Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-03-15T08:56:27.847Z","pid":16828,"hostname":"LAPTOP-HR70062D","msg":"End of node method closeAllBrowsers"}

@@ -1,0 +1,12 @@
+สำหรับ การติดตั้งเว็ปเพื่อตรวจการทำงานของโปรแกรม
+1  ให้ทำการเเตกไฟล์ ShabuProject For Test เเละเปิด VS Code ไฟล์ที่ ShabuProject For Test
+2  ทำการรันคำสั่ง docker-compose up -d  ใน terminal 
+3   จากนั้นทำการกดเข้าไปที่ Docker เข้าไปที่ contrainer ที่ชื่อว่า shabuproject เเล้วเข้าไปที่ Tomcast port 8081 เเละ เข้า phpMyAdmin ที่ port 8082 
+4   เมื่อเข้าเเล้ว ให้ copy http://localhost:8081/shabu/ เพื่อเข้าสู่หน้า role login 
+5   ทำการกดเข้าไปที่ role ลูกค้า เเละกดเข้าสู้ระบบ เเละให้ทำการ กรอก Username ความยาว เกิน 6 ตัว เเละ Password เกิน 8 ตัว (กรอกข้อมูลอะไรก็ได้เพื่อให้ระบบทำการสร้างฐานข้อมูลใน phpMyAdmin)
+6   ทำการ insert ข้อมูล ในไฟล์ SQL 
+*** หมายเหตุ *** 
+ต้องเปิดหน้าเว็ปเเละ หน้า phpMyAdmin ขึ้นมาก่อนการรันโปรเเกรม
+หาก มีเหตุขัดข้อง สามารถ ติดต่อได้ทาง Facebook Teerapat Ngamaka ครับ 
+ภาพ sceenshort ผมได้เก็บไว้ในโฟรเดอร์ Screenshort โดยเเบ่งเป็นเเต่ละหน้าจอ ครับ
+

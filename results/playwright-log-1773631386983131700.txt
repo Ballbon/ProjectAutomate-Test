@@ -1,0 +1,63 @@
+{"level":30,"time":"2026-03-16T03:23:09.521Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Listening on 127.0.0.1:7680"}
+{"level":30,"time":"2026-03-16T03:23:09.908Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-03-16T03:23:10.292Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Adding browser to stack: chromium, version: 141.0.7390.37"}
+{"level":30,"time":"2026-03-16T03:23:10.293Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-03-16T03:23:10.294Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-03-16T03:23:10.306Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-03-16T03:23:10.306Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":true,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-03-16T03:23:10.306Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@bd07d663d00cfaf2874d8578c6257a36\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=ce63bc5c-67b4-448d-a1e6-00acac77bccf\"}"}
+{"level":30,"time":"2026-03-16T03:23:10.306Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Trace file: "}
+{"level":30,"time":"2026-03-16T03:23:10.336Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Setting default timeout for context context=377414b7-2387-493e-b8a4-9232231390a1 to 10000"}
+{"level":30,"time":"2026-03-16T03:23:10.337Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Changed active context: context=377414b7-2387-493e-b8a4-9232231390a1"}
+{"level":30,"time":"2026-03-16T03:23:10.337Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"End of node method newContext"}
+{"level":30,"time":"2026-03-16T03:23:10.350Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-16T03:23:10.351Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@bd07d663d00cfaf2874d8578c6257a36\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=377414b7-2387-493e-b8a4-9232231390a1\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@11c76190f680ff09d89430d090edaab2\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":true,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=ce63bc5c-67b4-448d-a1e6-00acac77bccf\"}"}
+{"level":30,"time":"2026-03-16T03:23:10.633Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-16T03:23:10.634Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Changed active page"}
+{"level":30,"time":"2026-03-16T03:23:11.130Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-16T03:23:11.147Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Start of node method setViewportSize"}
+{"level":30,"time":"2026-03-16T03:23:11.151Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"End of node method setViewportSize"}
+{"level":30,"time":"2026-03-16T03:23:11.194Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T03:23:11.195Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@class='role-button manager'] in page."}
+{"level":30,"time":"2026-03-16T03:23:11.448Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T03:23:11.474Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T03:23:11.475Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T03:23:11.524Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T03:23:11.538Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T03:23:11.538Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='passwordInput'] in page."}
+{"level":30,"time":"2026-03-16T03:23:11.569Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T03:23:11.583Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T03:23:11.583Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@id='loginBtn'] in page."}
+{"level":30,"time":"2026-03-16T03:23:11.731Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T03:23:11.767Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T03:23:11.767Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@href='ManageTable'] in page."}
+{"level":30,"time":"2026-03-16T03:23:21.776Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  click"}
+================= Original suppressed error =================
+locator.click: Timeout 10000ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@href=\'ManageTable\']')[22m
+
+    at internalClick (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:12341:19)
+    at async click (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:12322:18)
+    at async PlaywrightServer.click (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:21.794Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T03:23:21.795Z","pid":15440,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T03:23:21.874Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Removed page=f164aee7-f3f6-4cdc-96ef-649093a0e005 from context=377414b7-2387-493e-b8a4-9232231390a1 page stack"}
+================= Original suppressed error =================
+page.screenshot: Target page, context or browser has been closed
+Call log:
+[2m  - taking page screenshot[22m
+[2m  - waiting for fonts to load...[22m
+[2m  - fonts loaded[22m
+
+    at takeScreenshot (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11166:16)
+    at PlaywrightServer.takeScreenshot (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:21.876Z","pid":15440,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  takeScreenshot"}

@@ -1,0 +1,136 @@
+  -- โต๊ะ 
+INSERT INTO tables (tableid, capacity, status) VALUES ('T01', '2', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T02', '2', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T03', '3', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T04', '4', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T05', '6', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T06', '8', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T07', '5', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T08', '2', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T09', '4', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T10', '4', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T11', '6', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T12', '5', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T13', '4', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T14', '9', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T15', '8', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T16', '5', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T17', '6', 'Free');
+INSERT INTO tables (tableid, capacity, status) VALUES ('T18', '8', 'Free');
+  
+
+
+
+
+-- ประเภทอาหาร
+INSERT INTO foodtype (foodtypeId, foodtypeName, description) VALUES
+(1, 'ผัก', 'ประเภทผักสดและวัตถุดิบจากพืช'),
+(2, 'ต่อคน', 'ประเภทน้ำอัดลม น้ำเปล่า และเครื่องดื่มอื่นๆ'),
+(3, 'อาหาร', 'ประเภทเมนูหลัก เช่น หมู เนื้อ ไก่ อาหารทั่วไป'),
+(4, 'เครื่องดื่ม', 'ราคาบุฟเฟ่ต์คิดตามจำนวนคน'),
+(5, 'ของหวาน','ไอติมเป็นต้น'),
+(6, 'ของทานเล่นและท็อปปิ้ง','ไส้กรอกเป็นต้น');
+
+
+
+-- ผู้จัดการ
+INSERT INTO `managers`(`username`, `password`) VALUES 
+('manager]','manager123');
+
+
+
+--  ลูกค้า
+INSERT INTO Customers (cusId, cususername, cuspassword, cusname, phonenumber, age, gmail) VALUES
+(1, 'Kongpop1', 'oong1111','kong','0613635015','18','kongpop123@gmail.com'),
+(2, 'teerapat123', 'teerapat123','ball','064585144','17','teerapat123@gmail.com'),
+
+
+
+
+
+--  พนักงาน***
+INSERT INTO employees (empUsername,empPassword,empname,age,position,image) VALUES
+('WAT01','WAT0123456','kongpop','50','พนักงานเสริฟ','http://localhost:8081/Zproject_shabu2/gotowelcomeCustomer?'),
+('CUS01','CUS0123456','Teerapat','80','แคชเชียร์','http://localhost:8081/Zproject_shabu2/gotowelcomeCustomer?');
+
+
+
+
+-- 1. หมวดผัก 
+INSERT INTO menufood (foodId, foodname, price, foodImage, foodtypeId) VALUES
+(1, 'ผักกาดขาว', 0, 'https://spfresh.co.th/wp-content/uploads/2022/12/%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%94%E0%B8%82%E0%B8%B2%E0%B8%A7%E0%B8%9B%E0%B8%A5%E0%B8%B5-1.jpg', 1),
+(2, 'ผักบุ้ง', 0, 'https://cdn-ikpgpdn.nitrocdn.com/tLoRzupMkqhbSMgOMvnedXGeHBZqobJG/assets/images/optimized/rev-7cc0abc/marew.net/wp-content/uploads/2024/01/morning-glory-white-background-1024x683.jpg', 1),
+(3, 'ผักกวางตุ้ง', 0, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT-neLeUqNJkmckEP6TA89wt7yOgHbi_ErXA&s', 1),
+(4, 'กะหล่ำปลีฝอย', 0, 'https://res.cloudinary.com/freshketimage001/image/upload/v1584505997/sq0hqo0l5wg4jhek3xil.png', 1),
+(5, 'ข้าวโพดอ่อน', 0, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLvNjqBTMjOcZNb16Fak_dUyh7AoglBv6O1w&s', 1),
+(6, 'แตงกวาญี่ปุ่น', 0, 'https://spfresh.co.th/wp-content/uploads/2022/12/%E0%B9%81%E0%B8%95%E0%B8%87%E0%B8%81%E0%B8%A7%E0%B8%B2%E0%B8%8D%E0%B8%B5%E0%B9%88%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%99-2.jpg', 1),
+(7, 'เห็ดเข็มทอง', 0, 'https://itp1.itopfile.com/ImageServer/6bc7e974bc8e6d88/0/0/194078z-z367474495242.webp', 1),
+(8, 'เห็ดออรินจิ', 0, 'https://res.cloudinary.com/freshketimage001/image/upload/v1658200420/y3prmmpnnoaqrxsuuunk.jpg', 1),
+(9, 'แครอท', 0, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNhmpwTaavUcfb8yamYIoO5fDlPZTJCt4-MQ&s', 1),
+(10, 'หัวไชเท้า', 0, 'https://res.cloudinary.com/freshketimage001/image/upload/v1542987355/uz1p7bsvekhe821v61sc.jpg', 1),
+(11, 'เห็ดหอมสด', 0, 'https://rsc-uat-fp-th.myshopify.com/cdn/shop/products/01-0062-hedhomsod-1kg_500x500.jpg?v=1633794436', 1),
+(12, 'ต้นหอมญี่ปุ่น', 0, 'https://image.makewebcdn.com/makeweb/m_1920x0/0FLHTRIyn/pdt/%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%AD%E0%B8%A1%E0%B8%8D%E0%B8%B5%E0%B9%88%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%99.jpg', 1),
+(13, 'ข้าวโพดหวาน', 0, 'https://res.cloudinary.com/freshketimage001/image/upload/v1696407986/rzeegw042ol7vz7sj808.jpg', 1);
+
+
+
+
+-- 2. หมวดบุฟเฟต์ 
+INSERT INTO menufood (foodId, foodname, price, foodImage, foodtypeId) VALUES
+(14, 'บุฟเฟต์เนื้อรวมรีฟีล', 239.00, 'https://img.pikbest.com/png-images/qiantu/original-cute-cartoon-delicious-buffet-small-hot-pot-hand-drawn-elements_2729953.png!sw800', 2),
+(15, 'บุฟเฟต์ธรรมดารวมรีฟีล', 199.00, 'https://img.pikbest.com/png-images/qiantu/original-cute-cartoon-delicious-buffet-small-hot-pot-hand-drawn-elements_2729953.png!sw800', 2);
+
+
+
+
+-- 3. หมวดเนื้อสัตว์และซีฟู้ด 
+ INSERT INTO menufood (foodId, foodname, price, foodImage, foodtypeId) VALUES
+(16, 'สามชั้นสไลด์', 0, 'https://image.makewebcdn.com/makeweb/m_1920x0/2nvp7NtPx/DefaultData/S__601268243_0.jpg', 3),
+(17, 'สันคอสไลด์', 0, 'https://sooktookkum.com/wp-content/uploads/2019/07/%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%84%E0%B8%AD%E0%B8%AA%E0%B9%84%E0%B8%A5%E0%B8%94%E0%B9%8C.jpg', 3),
+(18, 'ตับหมู', 0, 'https://www.mkrestaurant.com/public/uploads/mk_menu/images/f580b9bf9d968be9d1bb0c1ee62ddd14.jpg', 3),
+(19, 'เนื้อริบอายสไลด์', 0, 'https://itp1.itopfile.com/ImageServer/d41390444fa71e83/0/0/BEEFOnline-08z-z1047509675420.png', 3),
+(20, 'เนื้อโหนกสไลด์', 0, 'https://www.foodpromarts.com/media/catalog/product/cache/8b5127ac8d51d24681f35bb914e2eda0/t/h/thai_beef_hump_slice_21c6.jpg', 3),
+(21, 'หมูหมักนุ่ม', 0, 'https://st.bigc-cs.com/cdn-cgi/image/format=webp,quality=90/public/media/catalog/product/58/02/0211158/0211158_1-20251014173003-.jpg', 3),
+(22, 'ไก่หมักนุ่ม', 0, 'https://st.bigc-cs.com/cdn-cgi/image/format=webp,quality=90/public/media/catalog/product/90/02/0212390/0212390_1-20231114105926-.jpg', 3),
+(23, 'กุ้งสด', 0, 'https://res.cloudinary.com/freshketimage001/image/upload/v1695011802/h0z9yxvuzotvip7kvyha.jpg', 3),
+(24, 'ปลาหมึกกล้วย', 0, 'https://itp1.itopfile.com/ImageServer/itp_2055wcx2/0/0/%E0%B8%AB%E0%B8%A1%E0%B8%B6%E0%B8%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%A7%E0%B8%A2z-z491230075299.webp', 3),
+(25, 'ปลาดอลลี่', 0, 'https://image.makewebcdn.com/makeweb/m_1920x0/2nvp7NtPx/Vegetablefruit/%E0%B8%94%E0%B8%AD%E0%B8%A5%E0%B8%A5%E0%B8%B5%E0%B9%88.jpg', 3);
+
+
+
+-- 4. หมวดของทานเล่นและท็อปปิ้ง 
+INSERT INTO menufood (foodId, foodname, price, foodImage, foodtypeId) VALUES
+(26, 'มอสซาเรลล่าชีส', 0, 'https://www.foodtechthailand.co.th/uploads/FoodTech-023087.jpg', 6),
+(27, 'ไส้กรอกไก่รมควัน', 0, 'https://media.allonline.7eleven.co.th/pdmain/692843-03-allonline-sm.jpg', 6),
+(28, 'ปูอัดพรีเมียม', 0, 'https://oceanfreshseafoodthailand.com/wp-content/uploads/2024/10/OSAKI.jpg', 6),
+(29, 'ลูกชิ้นปลาบุ๋ม', 0, 'https://res.cloudinary.com/freshketimage001/image/upload/v1753415240/aipgsg81j43h053wnjur.png', 6),
+(30, 'เต้าหู้ปลา', 0, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIp1-7NCz9McIQXM87dY2DAU54PLsNW5l-_g&s', 6),
+(31, 'วุ้นเส้น', 0, 'https://st.bigc-cs.com/cdn-cgi/image/format=webp,quality=90/public/media/catalog/product/51/88/8850372000151/8850372000151_1-20221220174533-.jpg', 6),
+(32, 'บะหมี่หยก', 0, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6zLPSYVFkt4YreQ2q6jKG_78zD3TxZYYBEw&s', 6);
+
+
+
+-- 5. หมวดเครื่องดื่ม
+INSERT INTO menufood (foodId, foodname, price, foodImage, foodtypeId) VALUES
+(36, 'แฟนต้าน้ำแดง', 20.00, 'https://gourmetmarketthailand.com/_next/image?url=https%3A%2F%2Fmedia-stark.gourmetmarketthailand.com%2Fproducts%2Fcover%2F8851959108178-1-1758077666.374.webp&w=640&q=75', 4),
+(37, 'สไปรท์', 20.00, 'https://gourmetmarketthailand.com/_next/image?url=https%3A%2F%2Fmedia-stark.gourmetmarketthailand.com%2Fproducts%2Fcover%2F8851959108369-1-1757558557.341.webp&w=640&q=75', 4),
+(38, 'แฟนต้าน้ำส้ม', 20.00, 'https://media-stark.gourmetmarketthailand.com/products/cover/8851959132166-1-1728008551.093.webp', 4),
+(39, 'แฟนต้าน้ำเขียว', 20.00, 'https://gourmetmarketthailand.com/_next/image?url=https%3A%2F%2Fmedia-stark.gourmetmarketthailand.com%2Fproducts%2Fcover%2F8851959132180-1-1728008497.709.webp&w=640&q=75', 4),
+(40, 'ชเวปส์ มิกเซอร์ โซดา', 20.00, 'https://gourmetmarketthailand.com/_next/image?url=https%3A%2F%2Fmedia-stark.gourmetmarketthailand.com%2Fproducts%2Fcover%2F8851959132647-1-1725942227.813.webp&w=640&q=75', 4),
+(41, 'สิงห์ เลมอนโซดากระป๋อง', 20.00, 'https://gourmetmarketthailand.com/_next/image?url=https%3A%2F%2Fmedia-stark.gourmetmarketthailand.com%2Fproducts%2Fcover%2F8850999016863-1.webp&w=640&q=75', 4),
+(42, 'เบียร์สิงห์', 79.00, 'https://newyorkpizza.online/live/wp-content/uploads/2020/06/Singha-Beer.jpg', 4);
+
+
+
+-- 6. หมวดของหวาน
+INSERT INTO menufood (foodId, foodname, price, foodImage, foodtypeId) VALUES
+(43, 'ไอศกรีมรสวานิลลา', 29.00, 'https://assets.unileversolutions.com/v1/130604869.png?im=AspectCrop=(985,985);Resize=(985,985)', 5),
+(44, 'ไอศกรีมรสรวมมิตร', 29.00, 'https://assets.unileversolutions.com/v1/130604777.png?im=AspectCrop=(650,650);Resize=(650,650)', 5),
+(45, 'ไอศกรีมรสมะนาว', 29.00, 'https://assets.unileversolutions.com/v1/130604752.png?im=AspectCrop=(650,650);Resize=(650,650)', 5),
+(46, 'ไอศกรีมรสเผือก', 35.00, 'https://assets.unileversolutions.com/v1/130604856.png?im=AspectCrop=(650,650);Resize=(650,650)g', 5),
+(47, 'ไอศกรีมชาเขียว', 35.00, 'https://assets.unileversolutions.com/v1/130604759.png?im=AspectCrop=(650,650);Resize=(650,650)', 5),
+(48, 'ไอศกรีมรสช็อกชิป', 39.00, 'https://assets.unileversolutions.com/v1/130604721.png?im=AspectCrop=(650,650);Resize=(650,650)', 5),
+(49, 'ไอศกรีมสสตรอเบอร์รี่', 29.00, 'https://assets.unileversolutions.com/v1/130604849.png?im=AspectCrop=(650,650);Resize=(650,650)', 5),
+(50, 'ไอศกรีมคุกกี้แอนด์ครีม', 35.00, 'https://assets.unileversolutions.com/v1/130604768.png?im=AspectCrop=(650,650);Resize=(650,650)', 5),
+(51, 'ไอศกรีมรสช็อกโกแลต', 35.00, 'https://assets.unileversolutions.com/v1/130604737.png?im=AspectCrop=(650,650);Resize=(650,650)', 5),
+(52, 'ไอศกรีมรสเรนโบว์', 35.00, 'https://assets.unileversolutions.com/v1/130604805.png?im=AspectCrop=(650,650);Resize=(650,650)', 5);

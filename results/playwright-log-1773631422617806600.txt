@@ -1,0 +1,1161 @@
+{"level":30,"time":"2026-03-16T03:23:45.533Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Listening on 127.0.0.1:13637"}
+{"level":30,"time":"2026-03-16T03:23:45.649Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-03-16T03:23:46.159Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Adding browser to stack: chromium, version: 141.0.7390.37"}
+{"level":30,"time":"2026-03-16T03:23:46.160Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-03-16T03:23:46.160Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-03-16T03:23:46.172Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-03-16T03:23:46.173Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":true,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-03-16T03:23:46.173Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@7900ef306357893a88d6bed5506a6754\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=e4f51506-f738-460a-b45d-e41d91f5e414\"}"}
+{"level":30,"time":"2026-03-16T03:23:46.173Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Trace file: "}
+{"level":30,"time":"2026-03-16T03:23:46.198Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Setting default timeout for context context=7a9b2fb1-ee69-4d7e-84a3-5f3eef28bcc8 to 10000"}
+{"level":30,"time":"2026-03-16T03:23:46.199Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Changed active context: context=7a9b2fb1-ee69-4d7e-84a3-5f3eef28bcc8"}
+{"level":30,"time":"2026-03-16T03:23:46.199Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"End of node method newContext"}
+{"level":30,"time":"2026-03-16T03:23:46.208Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-16T03:23:46.209Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@7900ef306357893a88d6bed5506a6754\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=7a9b2fb1-ee69-4d7e-84a3-5f3eef28bcc8\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@2a3884a8a3ab5027bd3c03f9265aadb4\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":true,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=e4f51506-f738-460a-b45d-e41d91f5e414\"}"}
+{"level":30,"time":"2026-03-16T03:23:46.467Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-16T03:23:46.468Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Changed active page"}
+{"level":30,"time":"2026-03-16T03:23:46.960Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-16T03:23:46.973Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method setViewportSize"}
+{"level":30,"time":"2026-03-16T03:23:46.978Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"End of node method setViewportSize"}
+{"level":30,"time":"2026-03-16T03:23:47.017Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T03:23:47.018Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@class='role-button manager'] in page."}
+{"level":30,"time":"2026-03-16T03:23:47.181Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T03:23:47.203Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T03:23:47.204Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T03:23:47.259Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T03:23:47.272Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T03:23:47.272Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='passwordInput'] in page."}
+{"level":30,"time":"2026-03-16T03:23:47.298Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T03:23:47.311Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T03:23:47.311Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@id='loginBtn'] in page."}
+{"level":30,"time":"2026-03-16T03:23:47.405Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T03:23:47.435Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T03:23:47.436Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@href='ManageTable'] in page."}
+{"level":30,"time":"2026-03-16T03:23:51.670Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Removed page=309cb893-4232-4468-8ab1-d09b9d864135 from context=7a9b2fb1-ee69-4d7e-84a3-5f3eef28bcc8 page stack"}
+{"level":40,"time":"2026-03-16T03:23:51.672Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Supress locator.click: Target page, context or browser has been closed error"}
+{"level":30,"time":"2026-03-16T03:23:51.672Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T03:23:51.688Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.689Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.698Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.698Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.704Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.704Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.710Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.711Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.716Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.716Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.720Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.721Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.725Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.725Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.731Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.732Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.736Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.737Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.742Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.743Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.747Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.748Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.752Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.752Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.757Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.757Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.761Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.761Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.766Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.766Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.771Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.771Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.778Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.778Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.785Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.785Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.791Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.791Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.795Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.795Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.800Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.801Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.805Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.806Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.874Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.874Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.882Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.882Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.887Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.887Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.894Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.895Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.900Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.900Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.905Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.905Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.910Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.911Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.915Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.915Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.921Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.921Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.927Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.928Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.933Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.933Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.940Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.940Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.947Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.947Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.953Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.954Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.959Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.960Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.966Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.967Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.973Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.974Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.980Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.980Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.987Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.987Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:51.993Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:51.994Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.000Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.001Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.008Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.008Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.015Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.015Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.021Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.022Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.028Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.028Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.035Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.035Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.041Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.041Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.047Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.047Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.053Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.053Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.058Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.059Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.064Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.064Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.069Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.069Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.074Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.075Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.082Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.082Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.087Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.087Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.092Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.093Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.098Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.099Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.105Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.105Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.109Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.110Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.116Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.116Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.122Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.122Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.127Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.128Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.133Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.134Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.139Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.139Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.144Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.144Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.150Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.151Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.155Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.156Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.160Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.160Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.165Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.165Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.171Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.171Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.175Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.175Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.182Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+================= Original suppressed error =================
+Error: Could not find active page
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at findLocator (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11053:3)
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11719:25)
+    at PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.182Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+{"level":30,"time":"2026-03-16T03:23:52.190Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at takeScreenshot (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11152:3)
+    at PlaywrightServer.takeScreenshot (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-03-16T03:23:52.191Z","pid":16924,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  takeScreenshot"}

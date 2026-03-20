@@ -1,0 +1,821 @@
+{"level":30,"time":"2026-03-16T07:29:40.615Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Listening on 127.0.0.1:9352"}
+{"level":30,"time":"2026-03-16T07:29:40.752Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-03-16T07:29:41.057Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Adding browser to stack: chromium, version: 141.0.7390.37"}
+{"level":30,"time":"2026-03-16T07:29:41.057Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-03-16T07:29:41.058Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-03-16T07:29:41.068Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-03-16T07:29:41.069Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-03-16T07:29:41.069Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@903509ab0b42aad87769dac3d26f7260\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=57ba5bff-93db-4254-975d-c36d8d668eab\"}"}
+{"level":30,"time":"2026-03-16T07:29:41.069Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Trace file: "}
+{"level":30,"time":"2026-03-16T07:29:41.085Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Setting default timeout for context context=a1792f1f-75cb-492f-ba24-18ae6f2797c3 to 10000"}
+{"level":30,"time":"2026-03-16T07:29:41.085Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Changed active context: context=a1792f1f-75cb-492f-ba24-18ae6f2797c3"}
+{"level":30,"time":"2026-03-16T07:29:41.085Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method newContext"}
+{"level":30,"time":"2026-03-16T07:29:41.092Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-16T07:29:41.093Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@903509ab0b42aad87769dac3d26f7260\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=a1792f1f-75cb-492f-ba24-18ae6f2797c3\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@5464b5c71a08bdc44463213ebdb97e62\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=57ba5bff-93db-4254-975d-c36d8d668eab\"}"}
+{"level":30,"time":"2026-03-16T07:29:41.272Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-16T07:29:41.272Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Changed active page"}
+{"level":30,"time":"2026-03-16T07:29:41.820Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-16T07:29:41.855Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-16T07:29:41.866Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-16T07:29:41.876Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T07:29:41.876Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //i[@class='fas fa-user'] in page."}
+{"level":30,"time":"2026-03-16T07:29:42.286Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T07:29:42.295Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T07:29:42.296Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+{"level":30,"time":"2026-03-16T07:29:42.691Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T07:29:42.703Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:42.704Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:43.033Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:43.044Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:43.044Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='passwordInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:43.376Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:43.388Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T07:29:43.388Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@id='loginBtn'] in page."}
+{"level":30,"time":"2026-03-16T07:29:43.790Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T07:29:43.805Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:43.806Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='usernameError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:44.118Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'usernameError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="usernameError" class="error-message">ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:44.124Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:44.124Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:44.255Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:44.286Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:44.287Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-16T07:29:44.600Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'passwordError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="passwordError" class="error-message">รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:44.607Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:44.607Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-2.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:44.717Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:44.736Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:44.737Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:29:44.743Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:44.752Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:44.752Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:29:44.812Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='errorAlert'] containing ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"}
+{"level":30,"time":"2026-03-16T07:29:44.812Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:44.827Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:44.827Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+{"level":30,"time":"2026-03-16T07:29:45.131Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@class=\'logout-btn\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:45.135Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:45.135Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+{"level":30,"time":"2026-03-16T07:29:45.442Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@class=\'logout-btn\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:45.446Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:45.446Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-3.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:45.540Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:45.568Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:45.568Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //img[@alt='ShaBu Logo'] in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-16T07:29:46.574Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:46.581Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:46.581Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-4.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:46.679Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:46.699Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Reload page with options: {\"waitUntil\": \"load\"}"}
+{"level":30,"time":"2026-03-16T07:29:47.061Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:47.061Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:47.084Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:47.106Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:47.107Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:47.429Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:47.437Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:47.437Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='passwordInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:47.755Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:47.763Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T07:29:47.763Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@id='loginBtn'] in page."}
+{"level":30,"time":"2026-03-16T07:29:48.109Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T07:29:48.122Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:48.122Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='usernameError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:48.126Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:48.133Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:48.134Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='usernameError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:48.164Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='usernameError'] containing ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร"}
+{"level":30,"time":"2026-03-16T07:29:48.164Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:48.177Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:48.177Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-16T07:29:48.482Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'passwordError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="passwordError" class="error-message">รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:48.491Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:48.491Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-5.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:48.630Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:48.656Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:48.656Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:29:48.662Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:48.673Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:48.673Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:29:48.691Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='errorAlert'] containing ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"}
+{"level":30,"time":"2026-03-16T07:29:48.692Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:48.702Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:48.702Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+{"level":30,"time":"2026-03-16T07:29:49.013Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@class=\'logout-btn\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:49.022Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:49.022Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-6.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:49.145Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:49.182Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:49.182Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //img[@alt='ShaBu Logo'] in page."}
+{"level":30,"time":"2026-03-16T07:29:50.193Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:50.200Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:50.200Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-7.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:50.287Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:50.311Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Reload page with options: {\"waitUntil\": \"load\"}"}
+{"level":30,"time":"2026-03-16T07:29:50.667Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:50.668Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:50.686Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:50.707Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:50.707Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:51.038Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:51.042Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:51.042Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='passwordInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:51.365Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:51.369Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T07:29:51.369Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@id='loginBtn'] in page."}
+{"level":30,"time":"2026-03-16T07:29:51.691Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T07:29:51.701Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:51.701Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='usernameError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:51.705Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:51.711Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='usernameError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:51.711Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:51.732Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='usernameError'] containing ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร"}
+{"level":30,"time":"2026-03-16T07:29:51.732Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:51.740Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:51.740Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:52.051Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'passwordError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="passwordError" class="error-message">รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:52.102Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:52.102Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-8.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:52.200Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:52.218Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:52.218Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:29:52.222Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:52.230Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:52.230Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:29:52.248Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='errorAlert'] containing ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"}
+{"level":30,"time":"2026-03-16T07:29:52.248Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:52.258Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:52.258Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+{"level":30,"time":"2026-03-16T07:29:52.565Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@class=\'logout-btn\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:52.574Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:52.574Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-9.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:52.671Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:52.691Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:52.691Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //img[@alt='ShaBu Logo'] in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-16T07:29:53.701Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:53.709Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:53.709Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-10.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:53.829Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:53.847Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Reload page with options: {\"waitUntil\": \"load\"}"}
+{"level":30,"time":"2026-03-16T07:29:54.205Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:54.205Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:54.220Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:54.236Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:54.237Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:54.555Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:54.563Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:54.563Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='passwordInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:54.896Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:54.903Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T07:29:54.903Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@id='loginBtn'] in page."}
+{"level":30,"time":"2026-03-16T07:29:55.238Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T07:29:55.255Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:55.255Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='usernameError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:55.567Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'usernameError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="usernameError" class="error-message">ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:55.574Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:55.574Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-11.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:55.722Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:55.747Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:55.747Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:55.753Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:55.763Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:55.763Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:55.792Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='passwordError'] containing รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป"}
+{"level":30,"time":"2026-03-16T07:29:55.793Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:55.803Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:55.803Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:29:55.807Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:55.814Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:55.814Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:29:55.832Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='errorAlert'] containing ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"}
+{"level":30,"time":"2026-03-16T07:29:55.832Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:55.842Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:55.842Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-16T07:29:56.143Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@class=\'logout-btn\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:56.147Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:56.147Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+{"level":30,"time":"2026-03-16T07:29:56.453Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@class=\'logout-btn\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:56.460Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:56.460Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-12.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:56.587Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:56.628Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:56.628Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //img[@alt='ShaBu Logo'] in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-16T07:29:57.634Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:57.639Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:57.639Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-13.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:57.735Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:57.748Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Reload page with options: {\"waitUntil\": \"load\"}"}
+{"level":30,"time":"2026-03-16T07:29:58.094Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:58.094Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:58.112Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:58.132Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:58.132Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:58.449Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:58.456Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:58.456Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='passwordInput'] in page."}
+{"level":30,"time":"2026-03-16T07:29:58.779Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:29:58.785Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T07:29:58.785Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@id='loginBtn'] in page."}
+{"level":30,"time":"2026-03-16T07:29:59.119Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T07:29:59.135Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:59.136Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='usernameError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:59.443Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'usernameError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="usernameError" class="error-message">ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:59.450Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:59.450Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-14.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:29:59.590Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:59.612Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:59.613Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:59.617Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:59.624Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:59.624Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+{"level":30,"time":"2026-03-16T07:29:59.649Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='passwordError'] containing รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป"}
+{"level":30,"time":"2026-03-16T07:29:59.649Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:59.656Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:59.656Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:29:59.658Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:59.663Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:59.663Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:29:59.673Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='errorAlert'] containing ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"}
+{"level":30,"time":"2026-03-16T07:29:59.673Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:29:59.680Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:29:59.680Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-16T07:29:59.985Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@class=\'logout-btn\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:29:59.997Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:29:59.997Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-15.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:00.128Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:00.171Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:00.171Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //img[@alt='ShaBu Logo'] in page."}
+{"level":30,"time":"2026-03-16T07:30:01.186Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:01.195Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:01.195Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-16.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:01.294Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:01.312Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Reload page with options: {\"waitUntil\": \"load\"}"}
+{"level":30,"time":"2026-03-16T07:30:01.658Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:01.658Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:01.681Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:01.702Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:01.702Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:02.023Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:02.030Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:02.030Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='passwordInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:02.349Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:02.356Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T07:30:02.356Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@id='loginBtn'] in page."}
+{"level":30,"time":"2026-03-16T07:30:02.709Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T07:30:02.724Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:02.724Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='usernameError'] in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-16T07:30:03.035Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'usernameError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="usernameError" class="error-message">ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:03.039Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:03.039Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-17.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:03.134Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:03.151Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:03.151Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+{"level":30,"time":"2026-03-16T07:30:03.464Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'passwordError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="passwordError" class="error-message">รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:03.468Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:03.469Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-18.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:03.566Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:03.580Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:03.580Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:30:03.584Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:03.588Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:30:03.588Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:30:03.607Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='errorAlert'] containing ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"}
+{"level":30,"time":"2026-03-16T07:30:03.607Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:30:03.613Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:03.613Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+{"level":30,"time":"2026-03-16T07:30:03.928Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@class=\'logout-btn\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:03.938Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:03.939Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-19.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:04.039Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:04.074Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:04.075Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //img[@alt='ShaBu Logo'] in page."}
+{"level":30,"time":"2026-03-16T07:30:05.084Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:05.091Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:05.091Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-20.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:05.198Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:05.220Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Reload page with options: {\"waitUntil\": \"load\"}"}
+{"level":30,"time":"2026-03-16T07:30:05.569Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:05.569Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:05.583Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:05.599Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:05.599Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:05.920Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:05.926Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:05.926Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='passwordInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:06.247Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:06.254Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T07:30:06.254Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@id='loginBtn'] in page."}
+{"level":30,"time":"2026-03-16T07:30:06.633Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T07:30:06.652Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:06.652Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='usernameError'] in page."}
+{"level":30,"time":"2026-03-16T07:30:06.961Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'usernameError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="usernameError" class="error-message">ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:06.970Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:06.970Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-21.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:07.087Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:07.111Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:07.111Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+{"level":30,"time":"2026-03-16T07:30:07.414Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'passwordError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="passwordError" class="error-message">รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:07.419Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:07.420Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+{"level":30,"time":"2026-03-16T07:30:07.725Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'passwordError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="passwordError" class="error-message">รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:07.733Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:07.733Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-22.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:07.831Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:07.848Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:07.849Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:30:07.854Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:07.860Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:30:07.860Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:30:07.890Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='errorAlert'] containing ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"}
+{"level":30,"time":"2026-03-16T07:30:07.891Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:30:07.901Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:07.901Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+{"level":30,"time":"2026-03-16T07:30:08.208Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@class=\'logout-btn\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:08.218Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:08.218Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-23.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:08.330Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:08.368Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:08.368Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //img[@alt='ShaBu Logo'] in page."}
+{"level":30,"time":"2026-03-16T07:30:09.374Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:09.380Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:09.380Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-24.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:09.474Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:09.488Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Reload page with options: {\"waitUntil\": \"load\"}"}
+{"level":30,"time":"2026-03-16T07:30:09.830Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:09.830Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:09.848Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:09.861Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:09.861Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:10.182Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:10.187Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:10.187Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='passwordInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:10.507Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:10.512Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T07:30:10.513Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@id='loginBtn'] in page."}
+{"level":30,"time":"2026-03-16T07:30:10.858Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T07:30:10.871Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:10.871Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='usernameError'] in page."}
+{"level":30,"time":"2026-03-16T07:30:11.183Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'usernameError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="usernameError" class="error-message">ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:11.191Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:11.191Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-25.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:11.310Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:11.340Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:11.340Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+{"level":30,"time":"2026-03-16T07:30:11.646Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'passwordError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="passwordError" class="error-message">รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:11.653Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:11.653Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-26.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:11.746Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:11.764Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:11.764Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:30:11.768Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:11.775Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:30:11.775Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:30:11.797Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='errorAlert'] containing ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"}
+{"level":30,"time":"2026-03-16T07:30:11.798Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:30:11.804Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:11.805Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+{"level":30,"time":"2026-03-16T07:30:12.120Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@class=\'logout-btn\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:12.126Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:12.126Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-27.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:12.226Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:12.257Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:12.257Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //img[@alt='ShaBu Logo'] in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-16T07:30:13.272Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:13.278Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:13.278Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-28.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:13.374Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:13.392Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Reload page with options: {\"waitUntil\": \"load\"}"}
+{"level":30,"time":"2026-03-16T07:30:13.739Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:13.739Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:13.755Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:13.769Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:13.769Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:14.089Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:14.098Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:14.098Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='passwordInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:14.427Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-16T07:30:14.432Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-16T07:30:14.433Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@id='loginBtn'] in page."}
+{"level":30,"time":"2026-03-16T07:30:14.780Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-16T07:30:14.791Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:14.791Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='usernameError'] in page."}
+{"level":30,"time":"2026-03-16T07:30:15.106Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'usernameError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="usernameError" class="error-message">ชื่อผู้ใช้ต้องมีอย่างน้อย 6 ตัวอักษร</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:15.112Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:15.112Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-29.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:15.208Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:15.222Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:15.222Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='passwordError'] in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-16T07:30:15.538Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//div[@id=\'passwordError\']') to be visible[22m
+[2m    5 × locator resolved to hidden <div id="passwordError" class="error-message">รหัสผ่านต้องมีตัวอักษรและตัวเลข รวมกัน 8 ตัวขึ้นไป</div>[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:15.544Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:15.544Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-30.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:15.646Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:15.661Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:15.661Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:30:15.665Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:15.669Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-16T07:30:15.669Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@id='errorAlert'] in page."}
+{"level":30,"time":"2026-03-16T07:30:15.689Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Retrieved text for element //div[@id='errorAlert'] containing ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"}
+{"level":30,"time":"2026-03-16T07:30:15.689Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-16T07:30:15.696Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:15.696Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+================= Original suppressed error =================
+{"level":30,"time":"2026-03-16T07:30:16.003Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+locator.waitFor: Timeout 300ms exceeded.
+Call log:
+[2m  - waiting for locator('//a[@class=\'logout-btn\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:16.008Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:16.009Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-31.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:16.117Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:16.147Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:16.147Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //img[@alt='ShaBu Logo'] in page."}
+{"level":30,"time":"2026-03-16T07:30:17.148Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('//img[@alt=\'ShaBu Logo\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:17.156Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:17.156Z","pid":20780,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\results\\browser\\screenshot\\fail-screenshot-32.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-16T07:30:17.260Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-16T07:30:17.288Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Reload page with options: {\"waitUntil\": \"load\"}"}
+{"level":30,"time":"2026-03-16T07:30:17.639Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:17.639Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='usernameInput'] in page."}
+{"level":30,"time":"2026-03-16T07:30:17.662Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-16T07:30:17.686Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-16T07:30:17.689Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-16T07:30:17.722Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2026-03-16T07:30:17.754Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Removed page=75198bc0-578d-4ec0-85da-3bf0a365ee4e from context=a1792f1f-75cb-492f-ba24-18ae6f2797c3 page stack"}
+{"level":30,"time":"2026-03-16T07:30:18.025Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:12672:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13622:59)
+    at PlaywrightServer.setTimeout (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13873:57)
+    at Object.onReceiveHalfClose (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2026-03-16T07:30:18.043Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-16T07:30:18.043Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-16T07:30:18.989Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-03-16T07:30:18.989Z","pid":20780,"hostname":"LAPTOP-HR70062D","msg":"End of node method closeAllBrowsers"}

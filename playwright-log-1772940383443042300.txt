@@ -1,0 +1,85 @@
+{"level":30,"time":"2026-03-08T03:26:24.528Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Listening on 127.0.0.1:13088"}
+{"level":30,"time":"2026-03-08T03:26:24.806Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-03-08T03:26:25.037Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Adding browser to stack: chromium, version: 141.0.7390.37"}
+{"level":30,"time":"2026-03-08T03:26:25.038Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-03-08T03:26:25.038Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-03-08T03:26:25.049Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-03-08T03:26:25.050Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-03-08T03:26:25.050Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@83806c04b112e5661cea655be283d757\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=53d328a0-4388-43e1-9515-8525df6db98d\"}"}
+{"level":30,"time":"2026-03-08T03:26:25.050Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Trace file: "}
+{"level":30,"time":"2026-03-08T03:26:25.085Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Setting default timeout for context context=00a3ddcb-bd15-4a93-9647-c5da221ee0df to 10000"}
+{"level":30,"time":"2026-03-08T03:26:25.085Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Changed active context: context=00a3ddcb-bd15-4a93-9647-c5da221ee0df"}
+{"level":30,"time":"2026-03-08T03:26:25.085Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method newContext"}
+{"level":30,"time":"2026-03-08T03:26:25.092Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-08T03:26:25.093Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@83806c04b112e5661cea655be283d757\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=00a3ddcb-bd15-4a93-9647-c5da221ee0df\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@9618da7b7d0b4a92bc268e89c2b50c91\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=53d328a0-4388-43e1-9515-8525df6db98d\"}"}
+{"level":30,"time":"2026-03-08T03:26:25.278Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-08T03:26:25.278Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Changed active page"}
+{"level":30,"time":"2026-03-08T03:26:27.465Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-08T03:26:27.492Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-08T03:26:27.493Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //i[@class='fas fa-user'] in page."}
+{"level":30,"time":"2026-03-08T03:26:28.604Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-08T03:26:28.617Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-08T03:26:28.617Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //a[@class='logout-btn'] in page."}
+{"level":30,"time":"2026-03-08T03:26:29.740Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-08T03:26:29.747Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-08T03:26:29.747Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@class='register-link']/a in page."}
+{"level":30,"time":"2026-03-08T03:26:30.818Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-08T03:26:30.834Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:30.834Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='username'] in page."}
+{"level":30,"time":"2026-03-08T03:26:31.866Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:31.872Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:31.872Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='password'] in page."}
+{"level":30,"time":"2026-03-08T03:26:32.892Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:32.902Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:32.902Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='name'] in page."}
+{"level":30,"time":"2026-03-08T03:26:33.921Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:33.927Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:33.927Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='phonenumber'] in page."}
+{"level":30,"time":"2026-03-08T03:26:34.949Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:34.959Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:34.959Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='age'] in page."}
+{"level":30,"time":"2026-03-08T03:26:35.978Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:35.982Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:35.982Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='email'] in page."}
+{"level":30,"time":"2026-03-08T03:26:36.992Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-08T03:26:36.998Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-08T03:26:36.998Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //button[@type='submit'] in page."}
+{"level":30,"time":"2026-03-08T03:26:38.066Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method click"}
+{"level":30,"time":"2026-03-08T03:26:38.070Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-08T03:26:38.070Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //div[@class='login-section'] in page."}
+{"level":30,"time":"2026-03-08T03:26:38.087Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-08T03:26:38.098Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Reload page with options: {\"waitUntil\": \"load\"}"}
+{"level":30,"time":"2026-03-08T03:26:39.149Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-08T03:26:39.149Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Strict mode is enabled, find Locator with //input[@id='username'] in page."}
+{"level":30,"time":"2026-03-08T03:26:44.165Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Error of node method  waitForElementState"}
+================= Original suppressed error =================
+locator.waitFor: Timeout 5000ms exceeded.
+Call log:
+[2m  - waiting for locator('//input[@id=\'username\']') to be visible[22m
+
+    at waitForElementState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:11721:19)
+    at async PlaywrightServer.waitForElementsState (C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js:13635:28) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-03-08T03:26:44.171Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-08T03:26:44.171Z","pid":16976,"hostname":"LAPTOP-HR70062D","Take screenshot with options: ":{"path":"C:\\ProjectAutomate Test\\browser\\screenshot\\fail-screenshot-2.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-08T03:26:44.288Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-08T03:26:44.310Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-08T03:26:44.313Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-08T03:26:44.317Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-08T03:26:44.319Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-08T03:26:44.323Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-08T03:26:44.325Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-08T03:26:44.329Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-08T03:26:44.332Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-08T03:26:44.336Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Changed active context: context=00a3ddcb-bd15-4a93-9647-c5da221ee0df"}
+{"level":30,"time":"2026-03-08T03:26:44.336Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Changing current active page: page=4351421d-9890-4830-86b5-8239e7e78f2f"}
+{"level":30,"time":"2026-03-08T03:26:44.336Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Changed active page"}
+{"level":30,"time":"2026-03-08T03:26:44.345Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-08T03:26:44.365Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Removed page=e73548cc-565d-45d3-8c8b-8170b8c445f3 from context=00a3ddcb-bd15-4a93-9647-c5da221ee0df page stack"}
+{"level":30,"time":"2026-03-08T03:26:44.381Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-08T03:26:44.388Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-08T03:26:44.388Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-08T03:26:46.430Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-03-08T03:26:46.601Z","pid":16976,"hostname":"LAPTOP-HR70062D","msg":"End of node method closeAllBrowsers"}

@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.1 on win32)" generated="2026-03-16T14:10:55.030602" rpa="false" schemaversion="5">
+<suite id="s1" name="RegisterTestcase" source="c:\ProjectAutomate Test\Testcase\RegisterTestcase.robot">
+<kw name="Run Keywords" owner="BuiltIn" type="SETUP">
+<kw name="Open Website" owner="RegisterKeyword">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-03-16T14:10:55.928715" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 300.0, "timeout": 30000.0, "tracesDir": "C:\\ProjectAutomate Test\\browser\\traces\\temp\\e51a9908-9e6b-44bb-bac2-bb7daa65f2d5"}</msg>
+<msg time="2026-03-16T14:10:55.966217" level="INFO">Starting Browser process C:\Users\Teerapat  (Ball)\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:1817</msg>
+<msg time="2026-03-16T14:10:57.259880" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":300,"timeout":30000,"tracesDir":"C:\\ProjectAutomate Test\\browser\\traces\\temp\\e51a9908-9e6b-44bb-bac2-bb7daa65f2d5"}</msg>
+<arg>${BROWSER}</arg>
+<arg>headless=False</arg>
+<arg>slowMo=0.3</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-03-16T14:10:55.926290" elapsed="1.334101"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-03-16T14:10:57.263126" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-03-16T14:10:57.285303" level="INFO">Successfully created context. </msg>
+<msg time="2026-03-16T14:10:57.285303" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<arg>viewport={'width':1280,'height':720}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-03-16T14:10:57.260391" elapsed="0.025922"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-16T14:10:58.044459" level="INFO">Successfully initialized new page object and opened url: http://localhost:8081/shabu/</msg>
+<arg>${URL}</arg>
+<arg>wait_until=domcontentloaded</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-03-16T14:10:57.286313" elapsed="0.758146"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:10:55.926290" elapsed="2.119199"/>
+</kw>
+<kw name="Exel open" owner="RegisterKeyword">
+<kw name="Open Excel Document" owner="ExcelLibrary">
+<arg>${TABLE}</arg>
+<arg>${SHEET}</arg>
+<doc>Opens xlsx document file.</doc>
+<status status="PASS" start="2026-03-16T14:10:58.046485" elapsed="0.022158"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:10:58.045489" elapsed="0.023154"/>
+</kw>
+<arg>Open Website</arg>
+<arg>AND</arg>
+<arg>Exel open</arg>
+<doc>Executes all the given keywords in a sequence.</doc>
+<status status="PASS" start="2026-03-16T14:10:55.924784" elapsed="2.144869"/>
+</kw>
+<test id="s1-t1" name="Register Test Page" line="9">
+<kw name="Go to Customer Home Page" owner="RegisterKeyword">
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:10:58.089207" level="INFO">Clicks the element '//i[@class='fas fa-user']'.</msg>
+<arg>${customerBTU}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-16T14:10:58.088194" elapsed="0.390012"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:10:58.086666" elapsed="0.391540"/>
+</kw>
+<kw name="Go to login page" owner="RegisterKeyword">
+<kw name="Click" owner="Browser">
+<msg time="2026-03-16T14:10:58.480583" level="INFO">Clicks the element '//a[@class='logout-btn']'.</msg>
+<msg time="2026-03-16T14:10:58.491187" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: Tried to take screenshot, but no page was open.</msg>
+<msg time="2026-03-16T14:10:58.492897" level="INFO">See also file:///C:/ProjectAutomate%20Test/playwright-log.txt for additional details.</msg>
+<msg time="2026-03-16T14:10:58.493673" level="FAIL">Error: Could not find active page</msg>
+<arg>${gotoLogin}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="FAIL" start="2026-03-16T14:10:58.479565" elapsed="0.020097">Error: Could not find active page</status>
+</kw>
+<status status="FAIL" start="2026-03-16T14:10:58.478206" elapsed="0.022458">Error: Could not find active page</status>
+</kw>
+<kw name="Go to Register page" owner="RegisterKeyword">
+<status status="NOT RUN" start="2026-03-16T14:10:58.500664" elapsed="0.001065"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Read Row Excel" owner="RegisterKeyword">
+<var>${data}</var>
+<arg>${row}</arg>
+<status status="NOT RUN" start="2026-03-16T14:10:58.503795" elapsed="0.000000"/>
+</kw>
+<kw name="Input Register Data" owner="RegisterKeyword">
+<arg>${data}</arg>
+<status status="NOT RUN" start="2026-03-16T14:10:58.503795" elapsed="0.001000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${expected_result}</var>
+<arg>${data[7]}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-03-16T14:10:58.504795" elapsed="0.000000"/>
+</kw>
+<kw name="Get Registration Message" owner="RegisterKeyword">
+<var>${actual_result}</var>
+<status status="NOT RUN" start="2026-03-16T14:10:58.506304" elapsed="0.001211"/>
+</kw>
+<kw name="Verify And Save Result" owner="RegisterKeyword">
+<arg>${row}</arg>
+<arg>${expected_result}</arg>
+<arg>${actual_result}</arg>
+<status status="NOT RUN" start="2026-03-16T14:10:58.508532" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<var>${is_success}</var>
+<arg>Wait For Elements State</arg>
+<arg>${loginPage}</arg>
+<arg>visible</arg>
+<arg>timeout=1s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="NOT RUN" start="2026-03-16T14:10:58.509515" elapsed="0.000514"/>
+</kw>
+<if>
+<branch type="IF" condition="${is_success}">
+<kw name="Go to Register page" owner="RegisterKeyword">
+<status status="NOT RUN" start="2026-03-16T14:10:58.510561" elapsed="0.000000"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>${customername}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-03-16T14:10:58.510561" elapsed="0.001463"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${is_success}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-03-16T14:10:58.512024" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:10:58.510029" elapsed="0.001995"/>
+</branch>
+<branch type="ELSE">
+<kw name="Reload" owner="Browser">
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Reloads current active page.</doc>
+<status status="NOT RUN" start="2026-03-16T14:10:58.513037" elapsed="0.001001"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>${customername}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-03-16T14:10:58.515038" elapsed="0.000000"/>
+</kw>
+<kw name="Continue For Loop" owner="BuiltIn">
+<doc>Skips the current FOR loop iteration and continues from the next.</doc>
+<status status="NOT RUN" start="2026-03-16T14:10:58.516040" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-03-16T14:10:58.513037" elapsed="0.003516"/>
+</branch>
+<status status="NOT RUN" start="2026-03-16T14:10:58.510029" elapsed="0.006524"/>
+</if>
+<var name="${row}"/>
+<status status="NOT RUN" start="2026-03-16T14:10:58.502781" elapsed="0.013772"/>
+</iter>
+<var>${row}</var>
+<value>2</value>
+<value>30</value>
+<status status="NOT RUN" start="2026-03-16T14:10:58.502781" elapsed="0.013772"/>
+</for>
+<status status="FAIL" start="2026-03-16T14:10:58.069653" elapsed="0.448422">Error: Could not find active page</status>
+</test>
+<kw name="Run Keywords" owner="BuiltIn" type="TEARDOWN">
+<kw name="Excel Close" owner="RegisterKeyword">
+<kw name="Save Excel Document" owner="ExcelLibrary">
+<arg>${TABLE}</arg>
+<doc>Saves the current document to disk.</doc>
+<status status="PASS" start="2026-03-16T14:10:58.529170" elapsed="0.016068"/>
+</kw>
+<kw name="Close Current Excel Document" owner="ExcelLibrary">
+<doc>Closes current document.</doc>
+<status status="PASS" start="2026-03-16T14:10:58.545238" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:10:58.529170" elapsed="0.017082"/>
+</kw>
+<kw name="Close page1" owner="RegisterKeyword">
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-03-16T14:10:58.766407" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-16T14:10:58.546252" elapsed="0.220155"/>
+</kw>
+<status status="PASS" start="2026-03-16T14:10:58.546252" elapsed="0.220155"/>
+</kw>
+<arg>Excel Close</arg>
+<arg>AND</arg>
+<arg>Close page1</arg>
+<doc>Executes all the given keywords in a sequence.</doc>
+<status status="PASS" start="2026-03-16T14:10:58.527739" elapsed="0.238668"/>
+</kw>
+<status status="FAIL" start="2026-03-16T14:10:55.036743" elapsed="3.729664"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="RegisterTestcase" id="s1" pass="0" fail="1" skip="0">RegisterTestcase</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
